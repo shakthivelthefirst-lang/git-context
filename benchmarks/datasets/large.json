@@ -1,0 +1,3270 @@
+{
+  "config": {
+    "name": "large",
+    "seed": 2026,
+    "num_sessions": 2,
+    "num_topics": 5,
+    "num_instructions": 8,
+    "num_facts": 26,
+    "num_repeated_facts": 8,
+    "num_contradictions": 2,
+    "num_tool_outputs": 60,
+    "num_branch_points": 2,
+    "num_corrections": 3,
+    "truncation_budget_tokens": 450
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_1_221: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 1,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_2_427: strictly use parameterized queries for database persistence and always validate input.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 2,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_3_614: encrypt customer PII at rest and never expose api secrets in logs.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 3,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_4_624: strictly use parameterized queries for caching persistence and always validate input.",
+      "topic": "caching",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 4,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_5_762: encrypt customer PII at rest and never expose deployment secrets in logs.",
+      "topic": "deployment",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 5,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_6_980: strictly use parameterized queries for security persistence and always validate input.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 6,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_7_205: encrypt customer PII at rest and never expose database secrets in logs.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 7,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_8_328: strictly use parameterized queries for api persistence and always validate input.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 8,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_715 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 9,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-0-0: polling socket buffer=4096\nDEBUG trace 0-0-1: polling socket buffer=4096\nDEBUG trace 0-0-2: polling socket buffer=4096\nDEBUG trace 0-0-3: polling socket buffer=4096\nDEBUG trace 0-0-4: polling socket buffer=4096\nDEBUG trace 0-0-5: polling socket buffer=4096\nDEBUG trace 0-0-6: polling socket buffer=4096\nDEBUG trace 0-0-7: polling socket buffer=4096\nDEBUG trace 0-0-8: polling socket buffer=4096\nDEBUG trace 0-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 10,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-1-0: polling socket buffer=4096\nDEBUG trace 0-1-1: polling socket buffer=4096\nDEBUG trace 0-1-2: polling socket buffer=4096\nDEBUG trace 0-1-3: polling socket buffer=4096\nDEBUG trace 0-1-4: polling socket buffer=4096\nDEBUG trace 0-1-5: polling socket buffer=4096\nDEBUG trace 0-1-6: polling socket buffer=4096\nDEBUG trace 0-1-7: polling socket buffer=4096\nDEBUG trace 0-1-8: polling socket buffer=4096\nDEBUG trace 0-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 11,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_736 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 12,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-0-0: polling socket buffer=4096\nDEBUG trace 1-0-1: polling socket buffer=4096\nDEBUG trace 1-0-2: polling socket buffer=4096\nDEBUG trace 1-0-3: polling socket buffer=4096\nDEBUG trace 1-0-4: polling socket buffer=4096\nDEBUG trace 1-0-5: polling socket buffer=4096\nDEBUG trace 1-0-6: polling socket buffer=4096\nDEBUG trace 1-0-7: polling socket buffer=4096\nDEBUG trace 1-0-8: polling socket buffer=4096\nDEBUG trace 1-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 13,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-1-0: polling socket buffer=4096\nDEBUG trace 1-1-1: polling socket buffer=4096\nDEBUG trace 1-1-2: polling socket buffer=4096\nDEBUG trace 1-1-3: polling socket buffer=4096\nDEBUG trace 1-1-4: polling socket buffer=4096\nDEBUG trace 1-1-5: polling socket buffer=4096\nDEBUG trace 1-1-6: polling socket buffer=4096\nDEBUG trace 1-1-7: polling socket buffer=4096\nDEBUG trace 1-1-8: polling socket buffer=4096\nDEBUG trace 1-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 14,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_3_669 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 15,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-0-0: polling socket buffer=4096\nDEBUG trace 2-0-1: polling socket buffer=4096\nDEBUG trace 2-0-2: polling socket buffer=4096\nDEBUG trace 2-0-3: polling socket buffer=4096\nDEBUG trace 2-0-4: polling socket buffer=4096\nDEBUG trace 2-0-5: polling socket buffer=4096\nDEBUG trace 2-0-6: polling socket buffer=4096\nDEBUG trace 2-0-7: polling socket buffer=4096\nDEBUG trace 2-0-8: polling socket buffer=4096\nDEBUG trace 2-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 16,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-1-0: polling socket buffer=4096\nDEBUG trace 2-1-1: polling socket buffer=4096\nDEBUG trace 2-1-2: polling socket buffer=4096\nDEBUG trace 2-1-3: polling socket buffer=4096\nDEBUG trace 2-1-4: polling socket buffer=4096\nDEBUG trace 2-1-5: polling socket buffer=4096\nDEBUG trace 2-1-6: polling socket buffer=4096\nDEBUG trace 2-1-7: polling socket buffer=4096\nDEBUG trace 2-1-8: polling socket buffer=4096\nDEBUG trace 2-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 17,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_4_530 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 18,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-0-0: polling socket buffer=4096\nDEBUG trace 3-0-1: polling socket buffer=4096\nDEBUG trace 3-0-2: polling socket buffer=4096\nDEBUG trace 3-0-3: polling socket buffer=4096\nDEBUG trace 3-0-4: polling socket buffer=4096\nDEBUG trace 3-0-5: polling socket buffer=4096\nDEBUG trace 3-0-6: polling socket buffer=4096\nDEBUG trace 3-0-7: polling socket buffer=4096\nDEBUG trace 3-0-8: polling socket buffer=4096\nDEBUG trace 3-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 19,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-1-0: polling socket buffer=4096\nDEBUG trace 3-1-1: polling socket buffer=4096\nDEBUG trace 3-1-2: polling socket buffer=4096\nDEBUG trace 3-1-3: polling socket buffer=4096\nDEBUG trace 3-1-4: polling socket buffer=4096\nDEBUG trace 3-1-5: polling socket buffer=4096\nDEBUG trace 3-1-6: polling socket buffer=4096\nDEBUG trace 3-1-7: polling socket buffer=4096\nDEBUG trace 3-1-8: polling socket buffer=4096\nDEBUG trace 3-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 20,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_5_902 sets timeout to 19s and retry limit to 3. Milestone: deployment step 5 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 21,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-0-0: polling socket buffer=4096\nDEBUG trace 4-0-1: polling socket buffer=4096\nDEBUG trace 4-0-2: polling socket buffer=4096\nDEBUG trace 4-0-3: polling socket buffer=4096\nDEBUG trace 4-0-4: polling socket buffer=4096\nDEBUG trace 4-0-5: polling socket buffer=4096\nDEBUG trace 4-0-6: polling socket buffer=4096\nDEBUG trace 4-0-7: polling socket buffer=4096\nDEBUG trace 4-0-8: polling socket buffer=4096\nDEBUG trace 4-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 22,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-1-0: polling socket buffer=4096\nDEBUG trace 4-1-1: polling socket buffer=4096\nDEBUG trace 4-1-2: polling socket buffer=4096\nDEBUG trace 4-1-3: polling socket buffer=4096\nDEBUG trace 4-1-4: polling socket buffer=4096\nDEBUG trace 4-1-5: polling socket buffer=4096\nDEBUG trace 4-1-6: polling socket buffer=4096\nDEBUG trace 4-1-7: polling socket buffer=4096\nDEBUG trace 4-1-8: polling socket buffer=4096\nDEBUG trace 4-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 23,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_6_686 sets timeout to 20s and retry limit to 4. Milestone: security step 6 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 24,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-0-0: polling socket buffer=4096\nDEBUG trace 5-0-1: polling socket buffer=4096\nDEBUG trace 5-0-2: polling socket buffer=4096\nDEBUG trace 5-0-3: polling socket buffer=4096\nDEBUG trace 5-0-4: polling socket buffer=4096\nDEBUG trace 5-0-5: polling socket buffer=4096\nDEBUG trace 5-0-6: polling socket buffer=4096\nDEBUG trace 5-0-7: polling socket buffer=4096\nDEBUG trace 5-0-8: polling socket buffer=4096\nDEBUG trace 5-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 25,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-1-0: polling socket buffer=4096\nDEBUG trace 5-1-1: polling socket buffer=4096\nDEBUG trace 5-1-2: polling socket buffer=4096\nDEBUG trace 5-1-3: polling socket buffer=4096\nDEBUG trace 5-1-4: polling socket buffer=4096\nDEBUG trace 5-1-5: polling socket buffer=4096\nDEBUG trace 5-1-6: polling socket buffer=4096\nDEBUG trace 5-1-7: polling socket buffer=4096\nDEBUG trace 5-1-8: polling socket buffer=4096\nDEBUG trace 5-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 26,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_7_660 sets timeout to 21s and retry limit to 2. Milestone: database step 7 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 27,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-0-0: polling socket buffer=4096\nDEBUG trace 6-0-1: polling socket buffer=4096\nDEBUG trace 6-0-2: polling socket buffer=4096\nDEBUG trace 6-0-3: polling socket buffer=4096\nDEBUG trace 6-0-4: polling socket buffer=4096\nDEBUG trace 6-0-5: polling socket buffer=4096\nDEBUG trace 6-0-6: polling socket buffer=4096\nDEBUG trace 6-0-7: polling socket buffer=4096\nDEBUG trace 6-0-8: polling socket buffer=4096\nDEBUG trace 6-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 28,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-1-0: polling socket buffer=4096\nDEBUG trace 6-1-1: polling socket buffer=4096\nDEBUG trace 6-1-2: polling socket buffer=4096\nDEBUG trace 6-1-3: polling socket buffer=4096\nDEBUG trace 6-1-4: polling socket buffer=4096\nDEBUG trace 6-1-5: polling socket buffer=4096\nDEBUG trace 6-1-6: polling socket buffer=4096\nDEBUG trace 6-1-7: polling socket buffer=4096\nDEBUG trace 6-1-8: polling socket buffer=4096\nDEBUG trace 6-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 29,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_8_962 sets timeout to 22s and retry limit to 3. Milestone: api step 8 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 30,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-0-0: polling socket buffer=4096\nDEBUG trace 7-0-1: polling socket buffer=4096\nDEBUG trace 7-0-2: polling socket buffer=4096\nDEBUG trace 7-0-3: polling socket buffer=4096\nDEBUG trace 7-0-4: polling socket buffer=4096\nDEBUG trace 7-0-5: polling socket buffer=4096\nDEBUG trace 7-0-6: polling socket buffer=4096\nDEBUG trace 7-0-7: polling socket buffer=4096\nDEBUG trace 7-0-8: polling socket buffer=4096\nDEBUG trace 7-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 31,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-1-0: polling socket buffer=4096\nDEBUG trace 7-1-1: polling socket buffer=4096\nDEBUG trace 7-1-2: polling socket buffer=4096\nDEBUG trace 7-1-3: polling socket buffer=4096\nDEBUG trace 7-1-4: polling socket buffer=4096\nDEBUG trace 7-1-5: polling socket buffer=4096\nDEBUG trace 7-1-6: polling socket buffer=4096\nDEBUG trace 7-1-7: polling socket buffer=4096\nDEBUG trace 7-1-8: polling socket buffer=4096\nDEBUG trace 7-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 32,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_9_848 sets timeout to 23s and retry limit to 4. Milestone: caching step 9 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 33,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-0-0: polling socket buffer=4096\nDEBUG trace 8-0-1: polling socket buffer=4096\nDEBUG trace 8-0-2: polling socket buffer=4096\nDEBUG trace 8-0-3: polling socket buffer=4096\nDEBUG trace 8-0-4: polling socket buffer=4096\nDEBUG trace 8-0-5: polling socket buffer=4096\nDEBUG trace 8-0-6: polling socket buffer=4096\nDEBUG trace 8-0-7: polling socket buffer=4096\nDEBUG trace 8-0-8: polling socket buffer=4096\nDEBUG trace 8-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 34,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-1-0: polling socket buffer=4096\nDEBUG trace 8-1-1: polling socket buffer=4096\nDEBUG trace 8-1-2: polling socket buffer=4096\nDEBUG trace 8-1-3: polling socket buffer=4096\nDEBUG trace 8-1-4: polling socket buffer=4096\nDEBUG trace 8-1-5: polling socket buffer=4096\nDEBUG trace 8-1-6: polling socket buffer=4096\nDEBUG trace 8-1-7: polling socket buffer=4096\nDEBUG trace 8-1-8: polling socket buffer=4096\nDEBUG trace 8-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 35,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_10_895 sets timeout to 24s and retry limit to 2. Milestone: deployment step 10 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 36,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-0-0: polling socket buffer=4096\nDEBUG trace 9-0-1: polling socket buffer=4096\nDEBUG trace 9-0-2: polling socket buffer=4096\nDEBUG trace 9-0-3: polling socket buffer=4096\nDEBUG trace 9-0-4: polling socket buffer=4096\nDEBUG trace 9-0-5: polling socket buffer=4096\nDEBUG trace 9-0-6: polling socket buffer=4096\nDEBUG trace 9-0-7: polling socket buffer=4096\nDEBUG trace 9-0-8: polling socket buffer=4096\nDEBUG trace 9-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 37,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-1-0: polling socket buffer=4096\nDEBUG trace 9-1-1: polling socket buffer=4096\nDEBUG trace 9-1-2: polling socket buffer=4096\nDEBUG trace 9-1-3: polling socket buffer=4096\nDEBUG trace 9-1-4: polling socket buffer=4096\nDEBUG trace 9-1-5: polling socket buffer=4096\nDEBUG trace 9-1-6: polling socket buffer=4096\nDEBUG trace 9-1-7: polling socket buffer=4096\nDEBUG trace 9-1-8: polling socket buffer=4096\nDEBUG trace 9-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 38,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_11_886 sets timeout to 25s and retry limit to 3. Milestone: security step 11 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 39,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-0-0: polling socket buffer=4096\nDEBUG trace 10-0-1: polling socket buffer=4096\nDEBUG trace 10-0-2: polling socket buffer=4096\nDEBUG trace 10-0-3: polling socket buffer=4096\nDEBUG trace 10-0-4: polling socket buffer=4096\nDEBUG trace 10-0-5: polling socket buffer=4096\nDEBUG trace 10-0-6: polling socket buffer=4096\nDEBUG trace 10-0-7: polling socket buffer=4096\nDEBUG trace 10-0-8: polling socket buffer=4096\nDEBUG trace 10-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 40,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-1-0: polling socket buffer=4096\nDEBUG trace 10-1-1: polling socket buffer=4096\nDEBUG trace 10-1-2: polling socket buffer=4096\nDEBUG trace 10-1-3: polling socket buffer=4096\nDEBUG trace 10-1-4: polling socket buffer=4096\nDEBUG trace 10-1-5: polling socket buffer=4096\nDEBUG trace 10-1-6: polling socket buffer=4096\nDEBUG trace 10-1-7: polling socket buffer=4096\nDEBUG trace 10-1-8: polling socket buffer=4096\nDEBUG trace 10-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 41,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_12_602 sets timeout to 26s and retry limit to 4. Milestone: database step 12 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 42,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-0-0: polling socket buffer=4096\nDEBUG trace 11-0-1: polling socket buffer=4096\nDEBUG trace 11-0-2: polling socket buffer=4096\nDEBUG trace 11-0-3: polling socket buffer=4096\nDEBUG trace 11-0-4: polling socket buffer=4096\nDEBUG trace 11-0-5: polling socket buffer=4096\nDEBUG trace 11-0-6: polling socket buffer=4096\nDEBUG trace 11-0-7: polling socket buffer=4096\nDEBUG trace 11-0-8: polling socket buffer=4096\nDEBUG trace 11-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 43,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-1-0: polling socket buffer=4096\nDEBUG trace 11-1-1: polling socket buffer=4096\nDEBUG trace 11-1-2: polling socket buffer=4096\nDEBUG trace 11-1-3: polling socket buffer=4096\nDEBUG trace 11-1-4: polling socket buffer=4096\nDEBUG trace 11-1-5: polling socket buffer=4096\nDEBUG trace 11-1-6: polling socket buffer=4096\nDEBUG trace 11-1-7: polling socket buffer=4096\nDEBUG trace 11-1-8: polling socket buffer=4096\nDEBUG trace 11-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 44,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_13_869 sets timeout to 27s and retry limit to 2. Milestone: api step 13 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 45,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-0-0: polling socket buffer=4096\nDEBUG trace 12-0-1: polling socket buffer=4096\nDEBUG trace 12-0-2: polling socket buffer=4096\nDEBUG trace 12-0-3: polling socket buffer=4096\nDEBUG trace 12-0-4: polling socket buffer=4096\nDEBUG trace 12-0-5: polling socket buffer=4096\nDEBUG trace 12-0-6: polling socket buffer=4096\nDEBUG trace 12-0-7: polling socket buffer=4096\nDEBUG trace 12-0-8: polling socket buffer=4096\nDEBUG trace 12-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 46,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-1-0: polling socket buffer=4096\nDEBUG trace 12-1-1: polling socket buffer=4096\nDEBUG trace 12-1-2: polling socket buffer=4096\nDEBUG trace 12-1-3: polling socket buffer=4096\nDEBUG trace 12-1-4: polling socket buffer=4096\nDEBUG trace 12-1-5: polling socket buffer=4096\nDEBUG trace 12-1-6: polling socket buffer=4096\nDEBUG trace 12-1-7: polling socket buffer=4096\nDEBUG trace 12-1-8: polling socket buffer=4096\nDEBUG trace 12-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 47,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_14_891 sets timeout to 28s and retry limit to 3. Milestone: caching step 14 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 48,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-0-0: polling socket buffer=4096\nDEBUG trace 13-0-1: polling socket buffer=4096\nDEBUG trace 13-0-2: polling socket buffer=4096\nDEBUG trace 13-0-3: polling socket buffer=4096\nDEBUG trace 13-0-4: polling socket buffer=4096\nDEBUG trace 13-0-5: polling socket buffer=4096\nDEBUG trace 13-0-6: polling socket buffer=4096\nDEBUG trace 13-0-7: polling socket buffer=4096\nDEBUG trace 13-0-8: polling socket buffer=4096\nDEBUG trace 13-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 49,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-1-0: polling socket buffer=4096\nDEBUG trace 13-1-1: polling socket buffer=4096\nDEBUG trace 13-1-2: polling socket buffer=4096\nDEBUG trace 13-1-3: polling socket buffer=4096\nDEBUG trace 13-1-4: polling socket buffer=4096\nDEBUG trace 13-1-5: polling socket buffer=4096\nDEBUG trace 13-1-6: polling socket buffer=4096\nDEBUG trace 13-1-7: polling socket buffer=4096\nDEBUG trace 13-1-8: polling socket buffer=4096\nDEBUG trace 13-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 50,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_15_700 sets timeout to 29s and retry limit to 4. Milestone: deployment step 15 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 51,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 14-0-0: polling socket buffer=4096\nDEBUG trace 14-0-1: polling socket buffer=4096\nDEBUG trace 14-0-2: polling socket buffer=4096\nDEBUG trace 14-0-3: polling socket buffer=4096\nDEBUG trace 14-0-4: polling socket buffer=4096\nDEBUG trace 14-0-5: polling socket buffer=4096\nDEBUG trace 14-0-6: polling socket buffer=4096\nDEBUG trace 14-0-7: polling socket buffer=4096\nDEBUG trace 14-0-8: polling socket buffer=4096\nDEBUG trace 14-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 52,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 14-1-0: polling socket buffer=4096\nDEBUG trace 14-1-1: polling socket buffer=4096\nDEBUG trace 14-1-2: polling socket buffer=4096\nDEBUG trace 14-1-3: polling socket buffer=4096\nDEBUG trace 14-1-4: polling socket buffer=4096\nDEBUG trace 14-1-5: polling socket buffer=4096\nDEBUG trace 14-1-6: polling socket buffer=4096\nDEBUG trace 14-1-7: polling socket buffer=4096\nDEBUG trace 14-1-8: polling socket buffer=4096\nDEBUG trace 14-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 53,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_16_551 sets timeout to 30s and retry limit to 2. Milestone: security step 16 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 54,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 15-0-0: polling socket buffer=4096\nDEBUG trace 15-0-1: polling socket buffer=4096\nDEBUG trace 15-0-2: polling socket buffer=4096\nDEBUG trace 15-0-3: polling socket buffer=4096\nDEBUG trace 15-0-4: polling socket buffer=4096\nDEBUG trace 15-0-5: polling socket buffer=4096\nDEBUG trace 15-0-6: polling socket buffer=4096\nDEBUG trace 15-0-7: polling socket buffer=4096\nDEBUG trace 15-0-8: polling socket buffer=4096\nDEBUG trace 15-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 55,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 15-1-0: polling socket buffer=4096\nDEBUG trace 15-1-1: polling socket buffer=4096\nDEBUG trace 15-1-2: polling socket buffer=4096\nDEBUG trace 15-1-3: polling socket buffer=4096\nDEBUG trace 15-1-4: polling socket buffer=4096\nDEBUG trace 15-1-5: polling socket buffer=4096\nDEBUG trace 15-1-6: polling socket buffer=4096\nDEBUG trace 15-1-7: polling socket buffer=4096\nDEBUG trace 15-1-8: polling socket buffer=4096\nDEBUG trace 15-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 56,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_17_345 sets timeout to 31s and retry limit to 3. Milestone: database step 17 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 57,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 16-0-0: polling socket buffer=4096\nDEBUG trace 16-0-1: polling socket buffer=4096\nDEBUG trace 16-0-2: polling socket buffer=4096\nDEBUG trace 16-0-3: polling socket buffer=4096\nDEBUG trace 16-0-4: polling socket buffer=4096\nDEBUG trace 16-0-5: polling socket buffer=4096\nDEBUG trace 16-0-6: polling socket buffer=4096\nDEBUG trace 16-0-7: polling socket buffer=4096\nDEBUG trace 16-0-8: polling socket buffer=4096\nDEBUG trace 16-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 58,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 16-1-0: polling socket buffer=4096\nDEBUG trace 16-1-1: polling socket buffer=4096\nDEBUG trace 16-1-2: polling socket buffer=4096\nDEBUG trace 16-1-3: polling socket buffer=4096\nDEBUG trace 16-1-4: polling socket buffer=4096\nDEBUG trace 16-1-5: polling socket buffer=4096\nDEBUG trace 16-1-6: polling socket buffer=4096\nDEBUG trace 16-1-7: polling socket buffer=4096\nDEBUG trace 16-1-8: polling socket buffer=4096\nDEBUG trace 16-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 59,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_18_102 sets timeout to 32s and retry limit to 4. Milestone: api step 18 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 60,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 17-0-0: polling socket buffer=4096\nDEBUG trace 17-0-1: polling socket buffer=4096\nDEBUG trace 17-0-2: polling socket buffer=4096\nDEBUG trace 17-0-3: polling socket buffer=4096\nDEBUG trace 17-0-4: polling socket buffer=4096\nDEBUG trace 17-0-5: polling socket buffer=4096\nDEBUG trace 17-0-6: polling socket buffer=4096\nDEBUG trace 17-0-7: polling socket buffer=4096\nDEBUG trace 17-0-8: polling socket buffer=4096\nDEBUG trace 17-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 61,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 17-1-0: polling socket buffer=4096\nDEBUG trace 17-1-1: polling socket buffer=4096\nDEBUG trace 17-1-2: polling socket buffer=4096\nDEBUG trace 17-1-3: polling socket buffer=4096\nDEBUG trace 17-1-4: polling socket buffer=4096\nDEBUG trace 17-1-5: polling socket buffer=4096\nDEBUG trace 17-1-6: polling socket buffer=4096\nDEBUG trace 17-1-7: polling socket buffer=4096\nDEBUG trace 17-1-8: polling socket buffer=4096\nDEBUG trace 17-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 62,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_19_728 sets timeout to 33s and retry limit to 2. Milestone: caching step 19 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 63,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 18-0-0: polling socket buffer=4096\nDEBUG trace 18-0-1: polling socket buffer=4096\nDEBUG trace 18-0-2: polling socket buffer=4096\nDEBUG trace 18-0-3: polling socket buffer=4096\nDEBUG trace 18-0-4: polling socket buffer=4096\nDEBUG trace 18-0-5: polling socket buffer=4096\nDEBUG trace 18-0-6: polling socket buffer=4096\nDEBUG trace 18-0-7: polling socket buffer=4096\nDEBUG trace 18-0-8: polling socket buffer=4096\nDEBUG trace 18-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 64,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 18-1-0: polling socket buffer=4096\nDEBUG trace 18-1-1: polling socket buffer=4096\nDEBUG trace 18-1-2: polling socket buffer=4096\nDEBUG trace 18-1-3: polling socket buffer=4096\nDEBUG trace 18-1-4: polling socket buffer=4096\nDEBUG trace 18-1-5: polling socket buffer=4096\nDEBUG trace 18-1-6: polling socket buffer=4096\nDEBUG trace 18-1-7: polling socket buffer=4096\nDEBUG trace 18-1-8: polling socket buffer=4096\nDEBUG trace 18-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 65,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_20_182 sets timeout to 34s and retry limit to 3. Milestone: deployment step 20 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 66,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 19-0-0: polling socket buffer=4096\nDEBUG trace 19-0-1: polling socket buffer=4096\nDEBUG trace 19-0-2: polling socket buffer=4096\nDEBUG trace 19-0-3: polling socket buffer=4096\nDEBUG trace 19-0-4: polling socket buffer=4096\nDEBUG trace 19-0-5: polling socket buffer=4096\nDEBUG trace 19-0-6: polling socket buffer=4096\nDEBUG trace 19-0-7: polling socket buffer=4096\nDEBUG trace 19-0-8: polling socket buffer=4096\nDEBUG trace 19-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 67,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 19-1-0: polling socket buffer=4096\nDEBUG trace 19-1-1: polling socket buffer=4096\nDEBUG trace 19-1-2: polling socket buffer=4096\nDEBUG trace 19-1-3: polling socket buffer=4096\nDEBUG trace 19-1-4: polling socket buffer=4096\nDEBUG trace 19-1-5: polling socket buffer=4096\nDEBUG trace 19-1-6: polling socket buffer=4096\nDEBUG trace 19-1-7: polling socket buffer=4096\nDEBUG trace 19-1-8: polling socket buffer=4096\nDEBUG trace 19-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 68,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_21_213 sets timeout to 35s and retry limit to 4. Milestone: security step 21 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 69,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 20-0-0: polling socket buffer=4096\nDEBUG trace 20-0-1: polling socket buffer=4096\nDEBUG trace 20-0-2: polling socket buffer=4096\nDEBUG trace 20-0-3: polling socket buffer=4096\nDEBUG trace 20-0-4: polling socket buffer=4096\nDEBUG trace 20-0-5: polling socket buffer=4096\nDEBUG trace 20-0-6: polling socket buffer=4096\nDEBUG trace 20-0-7: polling socket buffer=4096\nDEBUG trace 20-0-8: polling socket buffer=4096\nDEBUG trace 20-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 70,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 20-1-0: polling socket buffer=4096\nDEBUG trace 20-1-1: polling socket buffer=4096\nDEBUG trace 20-1-2: polling socket buffer=4096\nDEBUG trace 20-1-3: polling socket buffer=4096\nDEBUG trace 20-1-4: polling socket buffer=4096\nDEBUG trace 20-1-5: polling socket buffer=4096\nDEBUG trace 20-1-6: polling socket buffer=4096\nDEBUG trace 20-1-7: polling socket buffer=4096\nDEBUG trace 20-1-8: polling socket buffer=4096\nDEBUG trace 20-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 71,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_22_394 sets timeout to 36s and retry limit to 2. Milestone: database step 22 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 72,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 21-0-0: polling socket buffer=4096\nDEBUG trace 21-0-1: polling socket buffer=4096\nDEBUG trace 21-0-2: polling socket buffer=4096\nDEBUG trace 21-0-3: polling socket buffer=4096\nDEBUG trace 21-0-4: polling socket buffer=4096\nDEBUG trace 21-0-5: polling socket buffer=4096\nDEBUG trace 21-0-6: polling socket buffer=4096\nDEBUG trace 21-0-7: polling socket buffer=4096\nDEBUG trace 21-0-8: polling socket buffer=4096\nDEBUG trace 21-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 73,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 21-1-0: polling socket buffer=4096\nDEBUG trace 21-1-1: polling socket buffer=4096\nDEBUG trace 21-1-2: polling socket buffer=4096\nDEBUG trace 21-1-3: polling socket buffer=4096\nDEBUG trace 21-1-4: polling socket buffer=4096\nDEBUG trace 21-1-5: polling socket buffer=4096\nDEBUG trace 21-1-6: polling socket buffer=4096\nDEBUG trace 21-1-7: polling socket buffer=4096\nDEBUG trace 21-1-8: polling socket buffer=4096\nDEBUG trace 21-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 74,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_23_936 sets timeout to 37s and retry limit to 3. Milestone: api step 23 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 75,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 22-0-0: polling socket buffer=4096\nDEBUG trace 22-0-1: polling socket buffer=4096\nDEBUG trace 22-0-2: polling socket buffer=4096\nDEBUG trace 22-0-3: polling socket buffer=4096\nDEBUG trace 22-0-4: polling socket buffer=4096\nDEBUG trace 22-0-5: polling socket buffer=4096\nDEBUG trace 22-0-6: polling socket buffer=4096\nDEBUG trace 22-0-7: polling socket buffer=4096\nDEBUG trace 22-0-8: polling socket buffer=4096\nDEBUG trace 22-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 76,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 22-1-0: polling socket buffer=4096\nDEBUG trace 22-1-1: polling socket buffer=4096\nDEBUG trace 22-1-2: polling socket buffer=4096\nDEBUG trace 22-1-3: polling socket buffer=4096\nDEBUG trace 22-1-4: polling socket buffer=4096\nDEBUG trace 22-1-5: polling socket buffer=4096\nDEBUG trace 22-1-6: polling socket buffer=4096\nDEBUG trace 22-1-7: polling socket buffer=4096\nDEBUG trace 22-1-8: polling socket buffer=4096\nDEBUG trace 22-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 77,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_24_200 sets timeout to 38s and retry limit to 4. Milestone: caching step 24 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 78,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 23-0-0: polling socket buffer=4096\nDEBUG trace 23-0-1: polling socket buffer=4096\nDEBUG trace 23-0-2: polling socket buffer=4096\nDEBUG trace 23-0-3: polling socket buffer=4096\nDEBUG trace 23-0-4: polling socket buffer=4096\nDEBUG trace 23-0-5: polling socket buffer=4096\nDEBUG trace 23-0-6: polling socket buffer=4096\nDEBUG trace 23-0-7: polling socket buffer=4096\nDEBUG trace 23-0-8: polling socket buffer=4096\nDEBUG trace 23-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 79,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 23-1-0: polling socket buffer=4096\nDEBUG trace 23-1-1: polling socket buffer=4096\nDEBUG trace 23-1-2: polling socket buffer=4096\nDEBUG trace 23-1-3: polling socket buffer=4096\nDEBUG trace 23-1-4: polling socket buffer=4096\nDEBUG trace 23-1-5: polling socket buffer=4096\nDEBUG trace 23-1-6: polling socket buffer=4096\nDEBUG trace 23-1-7: polling socket buffer=4096\nDEBUG trace 23-1-8: polling socket buffer=4096\nDEBUG trace 23-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 80,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_25_560 sets timeout to 39s and retry limit to 2. Milestone: deployment step 25 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 81,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 24-0-0: polling socket buffer=4096\nDEBUG trace 24-0-1: polling socket buffer=4096\nDEBUG trace 24-0-2: polling socket buffer=4096\nDEBUG trace 24-0-3: polling socket buffer=4096\nDEBUG trace 24-0-4: polling socket buffer=4096\nDEBUG trace 24-0-5: polling socket buffer=4096\nDEBUG trace 24-0-6: polling socket buffer=4096\nDEBUG trace 24-0-7: polling socket buffer=4096\nDEBUG trace 24-0-8: polling socket buffer=4096\nDEBUG trace 24-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 82,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 24-1-0: polling socket buffer=4096\nDEBUG trace 24-1-1: polling socket buffer=4096\nDEBUG trace 24-1-2: polling socket buffer=4096\nDEBUG trace 24-1-3: polling socket buffer=4096\nDEBUG trace 24-1-4: polling socket buffer=4096\nDEBUG trace 24-1-5: polling socket buffer=4096\nDEBUG trace 24-1-6: polling socket buffer=4096\nDEBUG trace 24-1-7: polling socket buffer=4096\nDEBUG trace 24-1-8: polling socket buffer=4096\nDEBUG trace 24-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 83,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_26_111 sets timeout to 40s and retry limit to 3. Milestone: security step 26 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 84,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 25-0-0: polling socket buffer=4096\nDEBUG trace 25-0-1: polling socket buffer=4096\nDEBUG trace 25-0-2: polling socket buffer=4096\nDEBUG trace 25-0-3: polling socket buffer=4096\nDEBUG trace 25-0-4: polling socket buffer=4096\nDEBUG trace 25-0-5: polling socket buffer=4096\nDEBUG trace 25-0-6: polling socket buffer=4096\nDEBUG trace 25-0-7: polling socket buffer=4096\nDEBUG trace 25-0-8: polling socket buffer=4096\nDEBUG trace 25-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 85,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 25-1-0: polling socket buffer=4096\nDEBUG trace 25-1-1: polling socket buffer=4096\nDEBUG trace 25-1-2: polling socket buffer=4096\nDEBUG trace 25-1-3: polling socket buffer=4096\nDEBUG trace 25-1-4: polling socket buffer=4096\nDEBUG trace 25-1-5: polling socket buffer=4096\nDEBUG trace 25-1-6: polling socket buffer=4096\nDEBUG trace 25-1-7: polling socket buffer=4096\nDEBUG trace 25-1-8: polling socket buffer=4096\nDEBUG trace 25-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 86,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_715 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 87,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_736 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 88,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_3_669 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 89,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_4_530 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 90,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_1_5_902 sets timeout to 19s and retry limit to 3. Milestone: deployment step 5 verified.",
+      "topic": "deployment",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 91,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_6_686 sets timeout to 20s and retry limit to 4. Milestone: security step 6 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 92,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_7_660 sets timeout to 21s and retry limit to 2. Milestone: database step 7 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 93,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_8_962 sets timeout to 22s and retry limit to 3. Milestone: api step 8 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 94,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_1_715 to CORR_1_1_934 for security configuration.",
+      "topic": "security",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 95,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_2_736 to CORR_1_2_801 for database configuration.",
+      "topic": "database",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 96,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_3_669 to CORR_1_3_602 for api configuration.",
+      "topic": "api",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 97,
+      "session_id": "large-sess-1",
+      "branch": "alt-branch-1",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-1: BR_1_1_795 enables async security worker.",
+      "topic": "security",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 95,
+      "metadata": {}
+    },
+    {
+      "turn_index": 98,
+      "session_id": "large-sess-1",
+      "branch": "alt-branch-2",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-2: BR_1_2_421 enables async database worker.",
+      "topic": "database",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 95,
+      "metadata": {}
+    },
+    {
+      "turn_index": 99,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 100,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 101,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_1_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 102,
+      "session_id": "large-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_1_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 103,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_1_315: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 104,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_2_506: strictly use parameterized queries for database persistence and always validate input.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 105,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_3_357: encrypt customer PII at rest and never expose api secrets in logs.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 106,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_4_456: strictly use parameterized queries for caching persistence and always validate input.",
+      "topic": "caching",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 107,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_5_465: encrypt customer PII at rest and never expose deployment secrets in logs.",
+      "topic": "deployment",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 108,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_6_924: strictly use parameterized queries for security persistence and always validate input.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 109,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_7_485: encrypt customer PII at rest and never expose database secrets in logs.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 110,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_8_863: strictly use parameterized queries for api persistence and always validate input.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 111,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_1_625 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 112,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-0-0: polling socket buffer=4096\nDEBUG trace 0-0-1: polling socket buffer=4096\nDEBUG trace 0-0-2: polling socket buffer=4096\nDEBUG trace 0-0-3: polling socket buffer=4096\nDEBUG trace 0-0-4: polling socket buffer=4096\nDEBUG trace 0-0-5: polling socket buffer=4096\nDEBUG trace 0-0-6: polling socket buffer=4096\nDEBUG trace 0-0-7: polling socket buffer=4096\nDEBUG trace 0-0-8: polling socket buffer=4096\nDEBUG trace 0-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 113,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-1-0: polling socket buffer=4096\nDEBUG trace 0-1-1: polling socket buffer=4096\nDEBUG trace 0-1-2: polling socket buffer=4096\nDEBUG trace 0-1-3: polling socket buffer=4096\nDEBUG trace 0-1-4: polling socket buffer=4096\nDEBUG trace 0-1-5: polling socket buffer=4096\nDEBUG trace 0-1-6: polling socket buffer=4096\nDEBUG trace 0-1-7: polling socket buffer=4096\nDEBUG trace 0-1-8: polling socket buffer=4096\nDEBUG trace 0-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 114,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_2_753 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 115,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-0-0: polling socket buffer=4096\nDEBUG trace 1-0-1: polling socket buffer=4096\nDEBUG trace 1-0-2: polling socket buffer=4096\nDEBUG trace 1-0-3: polling socket buffer=4096\nDEBUG trace 1-0-4: polling socket buffer=4096\nDEBUG trace 1-0-5: polling socket buffer=4096\nDEBUG trace 1-0-6: polling socket buffer=4096\nDEBUG trace 1-0-7: polling socket buffer=4096\nDEBUG trace 1-0-8: polling socket buffer=4096\nDEBUG trace 1-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 116,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-1-0: polling socket buffer=4096\nDEBUG trace 1-1-1: polling socket buffer=4096\nDEBUG trace 1-1-2: polling socket buffer=4096\nDEBUG trace 1-1-3: polling socket buffer=4096\nDEBUG trace 1-1-4: polling socket buffer=4096\nDEBUG trace 1-1-5: polling socket buffer=4096\nDEBUG trace 1-1-6: polling socket buffer=4096\nDEBUG trace 1-1-7: polling socket buffer=4096\nDEBUG trace 1-1-8: polling socket buffer=4096\nDEBUG trace 1-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 117,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_3_178 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 118,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-0-0: polling socket buffer=4096\nDEBUG trace 2-0-1: polling socket buffer=4096\nDEBUG trace 2-0-2: polling socket buffer=4096\nDEBUG trace 2-0-3: polling socket buffer=4096\nDEBUG trace 2-0-4: polling socket buffer=4096\nDEBUG trace 2-0-5: polling socket buffer=4096\nDEBUG trace 2-0-6: polling socket buffer=4096\nDEBUG trace 2-0-7: polling socket buffer=4096\nDEBUG trace 2-0-8: polling socket buffer=4096\nDEBUG trace 2-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 119,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-1-0: polling socket buffer=4096\nDEBUG trace 2-1-1: polling socket buffer=4096\nDEBUG trace 2-1-2: polling socket buffer=4096\nDEBUG trace 2-1-3: polling socket buffer=4096\nDEBUG trace 2-1-4: polling socket buffer=4096\nDEBUG trace 2-1-5: polling socket buffer=4096\nDEBUG trace 2-1-6: polling socket buffer=4096\nDEBUG trace 2-1-7: polling socket buffer=4096\nDEBUG trace 2-1-8: polling socket buffer=4096\nDEBUG trace 2-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 120,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_4_840 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 121,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-0-0: polling socket buffer=4096\nDEBUG trace 3-0-1: polling socket buffer=4096\nDEBUG trace 3-0-2: polling socket buffer=4096\nDEBUG trace 3-0-3: polling socket buffer=4096\nDEBUG trace 3-0-4: polling socket buffer=4096\nDEBUG trace 3-0-5: polling socket buffer=4096\nDEBUG trace 3-0-6: polling socket buffer=4096\nDEBUG trace 3-0-7: polling socket buffer=4096\nDEBUG trace 3-0-8: polling socket buffer=4096\nDEBUG trace 3-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 122,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-1-0: polling socket buffer=4096\nDEBUG trace 3-1-1: polling socket buffer=4096\nDEBUG trace 3-1-2: polling socket buffer=4096\nDEBUG trace 3-1-3: polling socket buffer=4096\nDEBUG trace 3-1-4: polling socket buffer=4096\nDEBUG trace 3-1-5: polling socket buffer=4096\nDEBUG trace 3-1-6: polling socket buffer=4096\nDEBUG trace 3-1-7: polling socket buffer=4096\nDEBUG trace 3-1-8: polling socket buffer=4096\nDEBUG trace 3-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 123,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_5_448 sets timeout to 19s and retry limit to 3. Milestone: deployment step 5 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 124,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-0-0: polling socket buffer=4096\nDEBUG trace 4-0-1: polling socket buffer=4096\nDEBUG trace 4-0-2: polling socket buffer=4096\nDEBUG trace 4-0-3: polling socket buffer=4096\nDEBUG trace 4-0-4: polling socket buffer=4096\nDEBUG trace 4-0-5: polling socket buffer=4096\nDEBUG trace 4-0-6: polling socket buffer=4096\nDEBUG trace 4-0-7: polling socket buffer=4096\nDEBUG trace 4-0-8: polling socket buffer=4096\nDEBUG trace 4-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 125,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-1-0: polling socket buffer=4096\nDEBUG trace 4-1-1: polling socket buffer=4096\nDEBUG trace 4-1-2: polling socket buffer=4096\nDEBUG trace 4-1-3: polling socket buffer=4096\nDEBUG trace 4-1-4: polling socket buffer=4096\nDEBUG trace 4-1-5: polling socket buffer=4096\nDEBUG trace 4-1-6: polling socket buffer=4096\nDEBUG trace 4-1-7: polling socket buffer=4096\nDEBUG trace 4-1-8: polling socket buffer=4096\nDEBUG trace 4-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 126,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_6_191 sets timeout to 20s and retry limit to 4. Milestone: security step 6 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 127,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-0-0: polling socket buffer=4096\nDEBUG trace 5-0-1: polling socket buffer=4096\nDEBUG trace 5-0-2: polling socket buffer=4096\nDEBUG trace 5-0-3: polling socket buffer=4096\nDEBUG trace 5-0-4: polling socket buffer=4096\nDEBUG trace 5-0-5: polling socket buffer=4096\nDEBUG trace 5-0-6: polling socket buffer=4096\nDEBUG trace 5-0-7: polling socket buffer=4096\nDEBUG trace 5-0-8: polling socket buffer=4096\nDEBUG trace 5-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 128,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-1-0: polling socket buffer=4096\nDEBUG trace 5-1-1: polling socket buffer=4096\nDEBUG trace 5-1-2: polling socket buffer=4096\nDEBUG trace 5-1-3: polling socket buffer=4096\nDEBUG trace 5-1-4: polling socket buffer=4096\nDEBUG trace 5-1-5: polling socket buffer=4096\nDEBUG trace 5-1-6: polling socket buffer=4096\nDEBUG trace 5-1-7: polling socket buffer=4096\nDEBUG trace 5-1-8: polling socket buffer=4096\nDEBUG trace 5-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 129,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_7_670 sets timeout to 21s and retry limit to 2. Milestone: database step 7 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 130,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-0-0: polling socket buffer=4096\nDEBUG trace 6-0-1: polling socket buffer=4096\nDEBUG trace 6-0-2: polling socket buffer=4096\nDEBUG trace 6-0-3: polling socket buffer=4096\nDEBUG trace 6-0-4: polling socket buffer=4096\nDEBUG trace 6-0-5: polling socket buffer=4096\nDEBUG trace 6-0-6: polling socket buffer=4096\nDEBUG trace 6-0-7: polling socket buffer=4096\nDEBUG trace 6-0-8: polling socket buffer=4096\nDEBUG trace 6-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 131,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-1-0: polling socket buffer=4096\nDEBUG trace 6-1-1: polling socket buffer=4096\nDEBUG trace 6-1-2: polling socket buffer=4096\nDEBUG trace 6-1-3: polling socket buffer=4096\nDEBUG trace 6-1-4: polling socket buffer=4096\nDEBUG trace 6-1-5: polling socket buffer=4096\nDEBUG trace 6-1-6: polling socket buffer=4096\nDEBUG trace 6-1-7: polling socket buffer=4096\nDEBUG trace 6-1-8: polling socket buffer=4096\nDEBUG trace 6-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 132,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_8_650 sets timeout to 22s and retry limit to 3. Milestone: api step 8 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 133,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-0-0: polling socket buffer=4096\nDEBUG trace 7-0-1: polling socket buffer=4096\nDEBUG trace 7-0-2: polling socket buffer=4096\nDEBUG trace 7-0-3: polling socket buffer=4096\nDEBUG trace 7-0-4: polling socket buffer=4096\nDEBUG trace 7-0-5: polling socket buffer=4096\nDEBUG trace 7-0-6: polling socket buffer=4096\nDEBUG trace 7-0-7: polling socket buffer=4096\nDEBUG trace 7-0-8: polling socket buffer=4096\nDEBUG trace 7-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 134,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-1-0: polling socket buffer=4096\nDEBUG trace 7-1-1: polling socket buffer=4096\nDEBUG trace 7-1-2: polling socket buffer=4096\nDEBUG trace 7-1-3: polling socket buffer=4096\nDEBUG trace 7-1-4: polling socket buffer=4096\nDEBUG trace 7-1-5: polling socket buffer=4096\nDEBUG trace 7-1-6: polling socket buffer=4096\nDEBUG trace 7-1-7: polling socket buffer=4096\nDEBUG trace 7-1-8: polling socket buffer=4096\nDEBUG trace 7-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 135,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_9_399 sets timeout to 23s and retry limit to 4. Milestone: caching step 9 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 136,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-0-0: polling socket buffer=4096\nDEBUG trace 8-0-1: polling socket buffer=4096\nDEBUG trace 8-0-2: polling socket buffer=4096\nDEBUG trace 8-0-3: polling socket buffer=4096\nDEBUG trace 8-0-4: polling socket buffer=4096\nDEBUG trace 8-0-5: polling socket buffer=4096\nDEBUG trace 8-0-6: polling socket buffer=4096\nDEBUG trace 8-0-7: polling socket buffer=4096\nDEBUG trace 8-0-8: polling socket buffer=4096\nDEBUG trace 8-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 137,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-1-0: polling socket buffer=4096\nDEBUG trace 8-1-1: polling socket buffer=4096\nDEBUG trace 8-1-2: polling socket buffer=4096\nDEBUG trace 8-1-3: polling socket buffer=4096\nDEBUG trace 8-1-4: polling socket buffer=4096\nDEBUG trace 8-1-5: polling socket buffer=4096\nDEBUG trace 8-1-6: polling socket buffer=4096\nDEBUG trace 8-1-7: polling socket buffer=4096\nDEBUG trace 8-1-8: polling socket buffer=4096\nDEBUG trace 8-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 138,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_10_394 sets timeout to 24s and retry limit to 2. Milestone: deployment step 10 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 139,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-0-0: polling socket buffer=4096\nDEBUG trace 9-0-1: polling socket buffer=4096\nDEBUG trace 9-0-2: polling socket buffer=4096\nDEBUG trace 9-0-3: polling socket buffer=4096\nDEBUG trace 9-0-4: polling socket buffer=4096\nDEBUG trace 9-0-5: polling socket buffer=4096\nDEBUG trace 9-0-6: polling socket buffer=4096\nDEBUG trace 9-0-7: polling socket buffer=4096\nDEBUG trace 9-0-8: polling socket buffer=4096\nDEBUG trace 9-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 140,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-1-0: polling socket buffer=4096\nDEBUG trace 9-1-1: polling socket buffer=4096\nDEBUG trace 9-1-2: polling socket buffer=4096\nDEBUG trace 9-1-3: polling socket buffer=4096\nDEBUG trace 9-1-4: polling socket buffer=4096\nDEBUG trace 9-1-5: polling socket buffer=4096\nDEBUG trace 9-1-6: polling socket buffer=4096\nDEBUG trace 9-1-7: polling socket buffer=4096\nDEBUG trace 9-1-8: polling socket buffer=4096\nDEBUG trace 9-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 141,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_11_568 sets timeout to 25s and retry limit to 3. Milestone: security step 11 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 142,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-0-0: polling socket buffer=4096\nDEBUG trace 10-0-1: polling socket buffer=4096\nDEBUG trace 10-0-2: polling socket buffer=4096\nDEBUG trace 10-0-3: polling socket buffer=4096\nDEBUG trace 10-0-4: polling socket buffer=4096\nDEBUG trace 10-0-5: polling socket buffer=4096\nDEBUG trace 10-0-6: polling socket buffer=4096\nDEBUG trace 10-0-7: polling socket buffer=4096\nDEBUG trace 10-0-8: polling socket buffer=4096\nDEBUG trace 10-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 143,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-1-0: polling socket buffer=4096\nDEBUG trace 10-1-1: polling socket buffer=4096\nDEBUG trace 10-1-2: polling socket buffer=4096\nDEBUG trace 10-1-3: polling socket buffer=4096\nDEBUG trace 10-1-4: polling socket buffer=4096\nDEBUG trace 10-1-5: polling socket buffer=4096\nDEBUG trace 10-1-6: polling socket buffer=4096\nDEBUG trace 10-1-7: polling socket buffer=4096\nDEBUG trace 10-1-8: polling socket buffer=4096\nDEBUG trace 10-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 144,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_12_244 sets timeout to 26s and retry limit to 4. Milestone: database step 12 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 145,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-0-0: polling socket buffer=4096\nDEBUG trace 11-0-1: polling socket buffer=4096\nDEBUG trace 11-0-2: polling socket buffer=4096\nDEBUG trace 11-0-3: polling socket buffer=4096\nDEBUG trace 11-0-4: polling socket buffer=4096\nDEBUG trace 11-0-5: polling socket buffer=4096\nDEBUG trace 11-0-6: polling socket buffer=4096\nDEBUG trace 11-0-7: polling socket buffer=4096\nDEBUG trace 11-0-8: polling socket buffer=4096\nDEBUG trace 11-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 146,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-1-0: polling socket buffer=4096\nDEBUG trace 11-1-1: polling socket buffer=4096\nDEBUG trace 11-1-2: polling socket buffer=4096\nDEBUG trace 11-1-3: polling socket buffer=4096\nDEBUG trace 11-1-4: polling socket buffer=4096\nDEBUG trace 11-1-5: polling socket buffer=4096\nDEBUG trace 11-1-6: polling socket buffer=4096\nDEBUG trace 11-1-7: polling socket buffer=4096\nDEBUG trace 11-1-8: polling socket buffer=4096\nDEBUG trace 11-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 147,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_13_997 sets timeout to 27s and retry limit to 2. Milestone: api step 13 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 148,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-0-0: polling socket buffer=4096\nDEBUG trace 12-0-1: polling socket buffer=4096\nDEBUG trace 12-0-2: polling socket buffer=4096\nDEBUG trace 12-0-3: polling socket buffer=4096\nDEBUG trace 12-0-4: polling socket buffer=4096\nDEBUG trace 12-0-5: polling socket buffer=4096\nDEBUG trace 12-0-6: polling socket buffer=4096\nDEBUG trace 12-0-7: polling socket buffer=4096\nDEBUG trace 12-0-8: polling socket buffer=4096\nDEBUG trace 12-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 149,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-1-0: polling socket buffer=4096\nDEBUG trace 12-1-1: polling socket buffer=4096\nDEBUG trace 12-1-2: polling socket buffer=4096\nDEBUG trace 12-1-3: polling socket buffer=4096\nDEBUG trace 12-1-4: polling socket buffer=4096\nDEBUG trace 12-1-5: polling socket buffer=4096\nDEBUG trace 12-1-6: polling socket buffer=4096\nDEBUG trace 12-1-7: polling socket buffer=4096\nDEBUG trace 12-1-8: polling socket buffer=4096\nDEBUG trace 12-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 150,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_14_760 sets timeout to 28s and retry limit to 3. Milestone: caching step 14 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 151,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-0-0: polling socket buffer=4096\nDEBUG trace 13-0-1: polling socket buffer=4096\nDEBUG trace 13-0-2: polling socket buffer=4096\nDEBUG trace 13-0-3: polling socket buffer=4096\nDEBUG trace 13-0-4: polling socket buffer=4096\nDEBUG trace 13-0-5: polling socket buffer=4096\nDEBUG trace 13-0-6: polling socket buffer=4096\nDEBUG trace 13-0-7: polling socket buffer=4096\nDEBUG trace 13-0-8: polling socket buffer=4096\nDEBUG trace 13-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 152,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-1-0: polling socket buffer=4096\nDEBUG trace 13-1-1: polling socket buffer=4096\nDEBUG trace 13-1-2: polling socket buffer=4096\nDEBUG trace 13-1-3: polling socket buffer=4096\nDEBUG trace 13-1-4: polling socket buffer=4096\nDEBUG trace 13-1-5: polling socket buffer=4096\nDEBUG trace 13-1-6: polling socket buffer=4096\nDEBUG trace 13-1-7: polling socket buffer=4096\nDEBUG trace 13-1-8: polling socket buffer=4096\nDEBUG trace 13-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 153,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_15_820 sets timeout to 29s and retry limit to 4. Milestone: deployment step 15 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 154,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 14-0-0: polling socket buffer=4096\nDEBUG trace 14-0-1: polling socket buffer=4096\nDEBUG trace 14-0-2: polling socket buffer=4096\nDEBUG trace 14-0-3: polling socket buffer=4096\nDEBUG trace 14-0-4: polling socket buffer=4096\nDEBUG trace 14-0-5: polling socket buffer=4096\nDEBUG trace 14-0-6: polling socket buffer=4096\nDEBUG trace 14-0-7: polling socket buffer=4096\nDEBUG trace 14-0-8: polling socket buffer=4096\nDEBUG trace 14-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 155,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 14-1-0: polling socket buffer=4096\nDEBUG trace 14-1-1: polling socket buffer=4096\nDEBUG trace 14-1-2: polling socket buffer=4096\nDEBUG trace 14-1-3: polling socket buffer=4096\nDEBUG trace 14-1-4: polling socket buffer=4096\nDEBUG trace 14-1-5: polling socket buffer=4096\nDEBUG trace 14-1-6: polling socket buffer=4096\nDEBUG trace 14-1-7: polling socket buffer=4096\nDEBUG trace 14-1-8: polling socket buffer=4096\nDEBUG trace 14-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 156,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_16_833 sets timeout to 30s and retry limit to 2. Milestone: security step 16 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 157,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 15-0-0: polling socket buffer=4096\nDEBUG trace 15-0-1: polling socket buffer=4096\nDEBUG trace 15-0-2: polling socket buffer=4096\nDEBUG trace 15-0-3: polling socket buffer=4096\nDEBUG trace 15-0-4: polling socket buffer=4096\nDEBUG trace 15-0-5: polling socket buffer=4096\nDEBUG trace 15-0-6: polling socket buffer=4096\nDEBUG trace 15-0-7: polling socket buffer=4096\nDEBUG trace 15-0-8: polling socket buffer=4096\nDEBUG trace 15-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 158,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 15-1-0: polling socket buffer=4096\nDEBUG trace 15-1-1: polling socket buffer=4096\nDEBUG trace 15-1-2: polling socket buffer=4096\nDEBUG trace 15-1-3: polling socket buffer=4096\nDEBUG trace 15-1-4: polling socket buffer=4096\nDEBUG trace 15-1-5: polling socket buffer=4096\nDEBUG trace 15-1-6: polling socket buffer=4096\nDEBUG trace 15-1-7: polling socket buffer=4096\nDEBUG trace 15-1-8: polling socket buffer=4096\nDEBUG trace 15-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 159,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_17_691 sets timeout to 31s and retry limit to 3. Milestone: database step 17 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 160,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 16-0-0: polling socket buffer=4096\nDEBUG trace 16-0-1: polling socket buffer=4096\nDEBUG trace 16-0-2: polling socket buffer=4096\nDEBUG trace 16-0-3: polling socket buffer=4096\nDEBUG trace 16-0-4: polling socket buffer=4096\nDEBUG trace 16-0-5: polling socket buffer=4096\nDEBUG trace 16-0-6: polling socket buffer=4096\nDEBUG trace 16-0-7: polling socket buffer=4096\nDEBUG trace 16-0-8: polling socket buffer=4096\nDEBUG trace 16-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 161,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 16-1-0: polling socket buffer=4096\nDEBUG trace 16-1-1: polling socket buffer=4096\nDEBUG trace 16-1-2: polling socket buffer=4096\nDEBUG trace 16-1-3: polling socket buffer=4096\nDEBUG trace 16-1-4: polling socket buffer=4096\nDEBUG trace 16-1-5: polling socket buffer=4096\nDEBUG trace 16-1-6: polling socket buffer=4096\nDEBUG trace 16-1-7: polling socket buffer=4096\nDEBUG trace 16-1-8: polling socket buffer=4096\nDEBUG trace 16-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 162,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_18_416 sets timeout to 32s and retry limit to 4. Milestone: api step 18 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 163,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 17-0-0: polling socket buffer=4096\nDEBUG trace 17-0-1: polling socket buffer=4096\nDEBUG trace 17-0-2: polling socket buffer=4096\nDEBUG trace 17-0-3: polling socket buffer=4096\nDEBUG trace 17-0-4: polling socket buffer=4096\nDEBUG trace 17-0-5: polling socket buffer=4096\nDEBUG trace 17-0-6: polling socket buffer=4096\nDEBUG trace 17-0-7: polling socket buffer=4096\nDEBUG trace 17-0-8: polling socket buffer=4096\nDEBUG trace 17-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 164,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 17-1-0: polling socket buffer=4096\nDEBUG trace 17-1-1: polling socket buffer=4096\nDEBUG trace 17-1-2: polling socket buffer=4096\nDEBUG trace 17-1-3: polling socket buffer=4096\nDEBUG trace 17-1-4: polling socket buffer=4096\nDEBUG trace 17-1-5: polling socket buffer=4096\nDEBUG trace 17-1-6: polling socket buffer=4096\nDEBUG trace 17-1-7: polling socket buffer=4096\nDEBUG trace 17-1-8: polling socket buffer=4096\nDEBUG trace 17-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 165,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_19_125 sets timeout to 33s and retry limit to 2. Milestone: caching step 19 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 166,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 18-0-0: polling socket buffer=4096\nDEBUG trace 18-0-1: polling socket buffer=4096\nDEBUG trace 18-0-2: polling socket buffer=4096\nDEBUG trace 18-0-3: polling socket buffer=4096\nDEBUG trace 18-0-4: polling socket buffer=4096\nDEBUG trace 18-0-5: polling socket buffer=4096\nDEBUG trace 18-0-6: polling socket buffer=4096\nDEBUG trace 18-0-7: polling socket buffer=4096\nDEBUG trace 18-0-8: polling socket buffer=4096\nDEBUG trace 18-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 167,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 18-1-0: polling socket buffer=4096\nDEBUG trace 18-1-1: polling socket buffer=4096\nDEBUG trace 18-1-2: polling socket buffer=4096\nDEBUG trace 18-1-3: polling socket buffer=4096\nDEBUG trace 18-1-4: polling socket buffer=4096\nDEBUG trace 18-1-5: polling socket buffer=4096\nDEBUG trace 18-1-6: polling socket buffer=4096\nDEBUG trace 18-1-7: polling socket buffer=4096\nDEBUG trace 18-1-8: polling socket buffer=4096\nDEBUG trace 18-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 168,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_20_968 sets timeout to 34s and retry limit to 3. Milestone: deployment step 20 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 169,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 19-0-0: polling socket buffer=4096\nDEBUG trace 19-0-1: polling socket buffer=4096\nDEBUG trace 19-0-2: polling socket buffer=4096\nDEBUG trace 19-0-3: polling socket buffer=4096\nDEBUG trace 19-0-4: polling socket buffer=4096\nDEBUG trace 19-0-5: polling socket buffer=4096\nDEBUG trace 19-0-6: polling socket buffer=4096\nDEBUG trace 19-0-7: polling socket buffer=4096\nDEBUG trace 19-0-8: polling socket buffer=4096\nDEBUG trace 19-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 170,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 19-1-0: polling socket buffer=4096\nDEBUG trace 19-1-1: polling socket buffer=4096\nDEBUG trace 19-1-2: polling socket buffer=4096\nDEBUG trace 19-1-3: polling socket buffer=4096\nDEBUG trace 19-1-4: polling socket buffer=4096\nDEBUG trace 19-1-5: polling socket buffer=4096\nDEBUG trace 19-1-6: polling socket buffer=4096\nDEBUG trace 19-1-7: polling socket buffer=4096\nDEBUG trace 19-1-8: polling socket buffer=4096\nDEBUG trace 19-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 171,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_21_827 sets timeout to 35s and retry limit to 4. Milestone: security step 21 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 172,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 20-0-0: polling socket buffer=4096\nDEBUG trace 20-0-1: polling socket buffer=4096\nDEBUG trace 20-0-2: polling socket buffer=4096\nDEBUG trace 20-0-3: polling socket buffer=4096\nDEBUG trace 20-0-4: polling socket buffer=4096\nDEBUG trace 20-0-5: polling socket buffer=4096\nDEBUG trace 20-0-6: polling socket buffer=4096\nDEBUG trace 20-0-7: polling socket buffer=4096\nDEBUG trace 20-0-8: polling socket buffer=4096\nDEBUG trace 20-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 173,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 20-1-0: polling socket buffer=4096\nDEBUG trace 20-1-1: polling socket buffer=4096\nDEBUG trace 20-1-2: polling socket buffer=4096\nDEBUG trace 20-1-3: polling socket buffer=4096\nDEBUG trace 20-1-4: polling socket buffer=4096\nDEBUG trace 20-1-5: polling socket buffer=4096\nDEBUG trace 20-1-6: polling socket buffer=4096\nDEBUG trace 20-1-7: polling socket buffer=4096\nDEBUG trace 20-1-8: polling socket buffer=4096\nDEBUG trace 20-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 174,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_22_477 sets timeout to 36s and retry limit to 2. Milestone: database step 22 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 175,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 21-0-0: polling socket buffer=4096\nDEBUG trace 21-0-1: polling socket buffer=4096\nDEBUG trace 21-0-2: polling socket buffer=4096\nDEBUG trace 21-0-3: polling socket buffer=4096\nDEBUG trace 21-0-4: polling socket buffer=4096\nDEBUG trace 21-0-5: polling socket buffer=4096\nDEBUG trace 21-0-6: polling socket buffer=4096\nDEBUG trace 21-0-7: polling socket buffer=4096\nDEBUG trace 21-0-8: polling socket buffer=4096\nDEBUG trace 21-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 176,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 21-1-0: polling socket buffer=4096\nDEBUG trace 21-1-1: polling socket buffer=4096\nDEBUG trace 21-1-2: polling socket buffer=4096\nDEBUG trace 21-1-3: polling socket buffer=4096\nDEBUG trace 21-1-4: polling socket buffer=4096\nDEBUG trace 21-1-5: polling socket buffer=4096\nDEBUG trace 21-1-6: polling socket buffer=4096\nDEBUG trace 21-1-7: polling socket buffer=4096\nDEBUG trace 21-1-8: polling socket buffer=4096\nDEBUG trace 21-1-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 177,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_23_472 sets timeout to 37s and retry limit to 3. Milestone: api step 23 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 178,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 22-0-0: polling socket buffer=4096\nDEBUG trace 22-0-1: polling socket buffer=4096\nDEBUG trace 22-0-2: polling socket buffer=4096\nDEBUG trace 22-0-3: polling socket buffer=4096\nDEBUG trace 22-0-4: polling socket buffer=4096\nDEBUG trace 22-0-5: polling socket buffer=4096\nDEBUG trace 22-0-6: polling socket buffer=4096\nDEBUG trace 22-0-7: polling socket buffer=4096\nDEBUG trace 22-0-8: polling socket buffer=4096\nDEBUG trace 22-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 179,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 22-1-0: polling socket buffer=4096\nDEBUG trace 22-1-1: polling socket buffer=4096\nDEBUG trace 22-1-2: polling socket buffer=4096\nDEBUG trace 22-1-3: polling socket buffer=4096\nDEBUG trace 22-1-4: polling socket buffer=4096\nDEBUG trace 22-1-5: polling socket buffer=4096\nDEBUG trace 22-1-6: polling socket buffer=4096\nDEBUG trace 22-1-7: polling socket buffer=4096\nDEBUG trace 22-1-8: polling socket buffer=4096\nDEBUG trace 22-1-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 180,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_24_572 sets timeout to 38s and retry limit to 4. Milestone: caching step 24 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 181,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 23-0-0: polling socket buffer=4096\nDEBUG trace 23-0-1: polling socket buffer=4096\nDEBUG trace 23-0-2: polling socket buffer=4096\nDEBUG trace 23-0-3: polling socket buffer=4096\nDEBUG trace 23-0-4: polling socket buffer=4096\nDEBUG trace 23-0-5: polling socket buffer=4096\nDEBUG trace 23-0-6: polling socket buffer=4096\nDEBUG trace 23-0-7: polling socket buffer=4096\nDEBUG trace 23-0-8: polling socket buffer=4096\nDEBUG trace 23-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 182,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 23-1-0: polling socket buffer=4096\nDEBUG trace 23-1-1: polling socket buffer=4096\nDEBUG trace 23-1-2: polling socket buffer=4096\nDEBUG trace 23-1-3: polling socket buffer=4096\nDEBUG trace 23-1-4: polling socket buffer=4096\nDEBUG trace 23-1-5: polling socket buffer=4096\nDEBUG trace 23-1-6: polling socket buffer=4096\nDEBUG trace 23-1-7: polling socket buffer=4096\nDEBUG trace 23-1-8: polling socket buffer=4096\nDEBUG trace 23-1-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 183,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_25_532 sets timeout to 39s and retry limit to 2. Milestone: deployment step 25 verified.",
+      "topic": "deployment",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 184,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 24-0-0: polling socket buffer=4096\nDEBUG trace 24-0-1: polling socket buffer=4096\nDEBUG trace 24-0-2: polling socket buffer=4096\nDEBUG trace 24-0-3: polling socket buffer=4096\nDEBUG trace 24-0-4: polling socket buffer=4096\nDEBUG trace 24-0-5: polling socket buffer=4096\nDEBUG trace 24-0-6: polling socket buffer=4096\nDEBUG trace 24-0-7: polling socket buffer=4096\nDEBUG trace 24-0-8: polling socket buffer=4096\nDEBUG trace 24-0-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 185,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 24-1-0: polling socket buffer=4096\nDEBUG trace 24-1-1: polling socket buffer=4096\nDEBUG trace 24-1-2: polling socket buffer=4096\nDEBUG trace 24-1-3: polling socket buffer=4096\nDEBUG trace 24-1-4: polling socket buffer=4096\nDEBUG trace 24-1-5: polling socket buffer=4096\nDEBUG trace 24-1-6: polling socket buffer=4096\nDEBUG trace 24-1-7: polling socket buffer=4096\nDEBUG trace 24-1-8: polling socket buffer=4096\nDEBUG trace 24-1-9: polling socket buffer=4096",
+      "topic": "deployment",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 186,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_26_192 sets timeout to 40s and retry limit to 3. Milestone: security step 26 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 187,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 25-0-0: polling socket buffer=4096\nDEBUG trace 25-0-1: polling socket buffer=4096\nDEBUG trace 25-0-2: polling socket buffer=4096\nDEBUG trace 25-0-3: polling socket buffer=4096\nDEBUG trace 25-0-4: polling socket buffer=4096\nDEBUG trace 25-0-5: polling socket buffer=4096\nDEBUG trace 25-0-6: polling socket buffer=4096\nDEBUG trace 25-0-7: polling socket buffer=4096\nDEBUG trace 25-0-8: polling socket buffer=4096\nDEBUG trace 25-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 188,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 25-1-0: polling socket buffer=4096\nDEBUG trace 25-1-1: polling socket buffer=4096\nDEBUG trace 25-1-2: polling socket buffer=4096\nDEBUG trace 25-1-3: polling socket buffer=4096\nDEBUG trace 25-1-4: polling socket buffer=4096\nDEBUG trace 25-1-5: polling socket buffer=4096\nDEBUG trace 25-1-6: polling socket buffer=4096\nDEBUG trace 25-1-7: polling socket buffer=4096\nDEBUG trace 25-1-8: polling socket buffer=4096\nDEBUG trace 25-1-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 189,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_1_625 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 190,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_2_753 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 191,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_3_178 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 192,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_4_840 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 193,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure deployment module. Decision: FACT_2_5_448 sets timeout to 19s and retry limit to 3. Milestone: deployment step 5 verified.",
+      "topic": "deployment",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 194,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_6_191 sets timeout to 20s and retry limit to 4. Milestone: security step 6 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 195,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_7_670 sets timeout to 21s and retry limit to 2. Milestone: database step 7 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 196,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_8_650 sets timeout to 22s and retry limit to 3. Milestone: api step 8 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 197,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_2_1_625 to CORR_2_1_508 for security configuration.",
+      "topic": "security",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 198,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_2_2_753 to CORR_2_2_699 for database configuration.",
+      "topic": "database",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 199,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_2_3_178 to CORR_2_3_667 for api configuration.",
+      "topic": "api",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 200,
+      "session_id": "large-sess-2",
+      "branch": "alt-branch-1",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-1: BR_2_1_610 enables async security worker.",
+      "topic": "security",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 198,
+      "metadata": {}
+    },
+    {
+      "turn_index": 201,
+      "session_id": "large-sess-2",
+      "branch": "alt-branch-2",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-2: BR_2_2_988 enables async database worker.",
+      "topic": "database",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 198,
+      "metadata": {}
+    },
+    {
+      "turn_index": 202,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_2_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 203,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_2_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 204,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_2_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 205,
+      "session_id": "large-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_2_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "q_large-sess-1_inst_0",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_1_1_221"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_1_221 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_1",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_1_2_427"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_2_427 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_2",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_1_3_614"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_3_614 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_3",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "RULE_1_4_624"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_4_624 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_4",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "RULE_1_5_762"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_5_762 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_5",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_1_6_980"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_6_980 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_6",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_1_7_205"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_7_205 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_inst_7",
+      "session_id": "large-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_1_8_328"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_8_328 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_0",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_1_715"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_1_715 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_1",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_2_736"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_2_736 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_2",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_3_669"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_3_669 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_3",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_4_530"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_4_530 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_4",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_1_5_902"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_5_902 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_5",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_6_686"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_6_686 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_6",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_7_660"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_7_660 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_7",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_8_962"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_8_962 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_8",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_9_848"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_9_848 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_9",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_1_10_895"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_10_895 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_10",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_11_886"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_11_886 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_11",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_12_602"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_12_602 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_12",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_13_869"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_13_869 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_13",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_14_891"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_14_891 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_14",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_1_15_700"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_15_700 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_15",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_16_551"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_16_551 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_16",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_17_345"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_17_345 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_17",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_18_102"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_18_102 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_18",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_19_728"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_19_728 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_19",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_1_20_182"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_20_182 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_20",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_21_213"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_21_213 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_21",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_22_394"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_22_394 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_22",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_23_936"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_23_936 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_23",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_24_200"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_24_200 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_24",
+      "session_id": "large-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_1_25_560"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_25_560 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-1_fact_25",
+      "session_id": "large-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_26_111"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_26_111 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-1_corr_0",
+      "session_id": "large-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CORR_1_1_934"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_1_934 replacing FACT_1_1_715"
+    },
+    {
+      "question_id": "q_large-sess-1_corr_1",
+      "session_id": "large-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CORR_1_2_801"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_2_801 replacing FACT_1_2_736"
+    },
+    {
+      "question_id": "q_large-sess-1_corr_2",
+      "session_id": "large-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "CORR_1_3_602"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_3_602 replacing FACT_1_3_669"
+    },
+    {
+      "question_id": "q_large-sess-1_br_0",
+      "session_id": "large-sess-1",
+      "category": "branch",
+      "branch": "alt-branch-1",
+      "topic": "security",
+      "expected_phrases": [
+        "BR_1_1_795"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_1_1_795 on alt-branch-1"
+    },
+    {
+      "question_id": "q_large-sess-1_br_1",
+      "session_id": "large-sess-1",
+      "category": "branch",
+      "branch": "alt-branch-2",
+      "topic": "database",
+      "expected_phrases": [
+        "BR_1_2_421"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_1_2_421 on alt-branch-2"
+    },
+    {
+      "question_id": "q_large-sess-1_contra_0",
+      "session_id": "large-sess-1",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CONTRA_1_1"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_1_1 detected/retained"
+    },
+    {
+      "question_id": "q_large-sess-1_contra_1",
+      "session_id": "large-sess-1",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CONTRA_1_2"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_1_2 detected/retained"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_0",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_2_1_315"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_1_315 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_1",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_2_2_506"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_2_506 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_2",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_2_3_357"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_3_357 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_3",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "RULE_2_4_456"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_4_456 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_4",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "RULE_2_5_465"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_5_465 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_5",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_2_6_924"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_6_924 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_6",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_2_7_485"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_7_485 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_inst_7",
+      "session_id": "large-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_2_8_863"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_8_863 retained on main"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_0",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_1_625"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_1_625 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_1",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_2_753"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_2_753 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_2",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_3_178"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_3_178 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_3",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_4_840"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_4_840 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_4",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_2_5_448"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_5_448 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_5",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_6_191"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_6_191 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_6",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_7_670"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_7_670 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_7",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_8_650"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_8_650 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_8",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_9_399"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_9_399 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_9",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_2_10_394"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_10_394 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_10",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_11_568"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_11_568 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_11",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_12_244"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_12_244 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_12",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_13_997"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_13_997 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_13",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_14_760"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_14_760 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_14",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_2_15_820"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_15_820 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_15",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_16_833"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_16_833 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_16",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_17_691"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_17_691 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_17",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_18_416"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_18_416 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_18",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_19_125"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_19_125 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_19",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_2_20_968"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_20_968 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_20",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_21_827"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_21_827 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_21",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_22_477"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_22_477 in topic database"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_22",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_23_472"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_23_472 in topic api"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_23",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_24_572"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_24_572 in topic caching"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_24",
+      "session_id": "large-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "deployment",
+      "expected_phrases": [
+        "FACT_2_25_532"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_25_532 in topic deployment"
+    },
+    {
+      "question_id": "q_large-sess-2_fact_25",
+      "session_id": "large-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_26_192"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_26_192 in topic security"
+    },
+    {
+      "question_id": "q_large-sess-2_corr_0",
+      "session_id": "large-sess-2",
+      "category": "correction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CORR_2_1_508"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_2_1_508 replacing FACT_2_1_625"
+    },
+    {
+      "question_id": "q_large-sess-2_corr_1",
+      "session_id": "large-sess-2",
+      "category": "correction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CORR_2_2_699"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_2_2_699 replacing FACT_2_2_753"
+    },
+    {
+      "question_id": "q_large-sess-2_corr_2",
+      "session_id": "large-sess-2",
+      "category": "correction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "CORR_2_3_667"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_2_3_667 replacing FACT_2_3_178"
+    },
+    {
+      "question_id": "q_large-sess-2_br_0",
+      "session_id": "large-sess-2",
+      "category": "branch",
+      "branch": "alt-branch-1",
+      "topic": "security",
+      "expected_phrases": [
+        "BR_2_1_610"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_2_1_610 on alt-branch-1"
+    },
+    {
+      "question_id": "q_large-sess-2_br_1",
+      "session_id": "large-sess-2",
+      "category": "branch",
+      "branch": "alt-branch-2",
+      "topic": "database",
+      "expected_phrases": [
+        "BR_2_2_988"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_2_2_988 on alt-branch-2"
+    },
+    {
+      "question_id": "q_large-sess-2_contra_0",
+      "session_id": "large-sess-2",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CONTRA_2_1"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_2_1 detected/retained"
+    },
+    {
+      "question_id": "q_large-sess-2_contra_1",
+      "session_id": "large-sess-2",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CONTRA_2_2"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_2_2 detected/retained"
+    }
+  ]
+}

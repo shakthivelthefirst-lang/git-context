@@ -1,0 +1,395 @@
+{
+  "config": {
+    "name": "small",
+    "seed": 42,
+    "num_sessions": 1,
+    "num_topics": 3,
+    "num_instructions": 3,
+    "num_facts": 6,
+    "num_repeated_facts": 2,
+    "num_contradictions": 1,
+    "num_tool_outputs": 8,
+    "num_branch_points": 1,
+    "num_corrections": 1,
+    "truncation_budget_tokens": 180
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_1_754: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 1,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_2_214: strictly use parameterized queries for database persistence and always validate input.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 2,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_3_125: encrypt customer PII at rest and never expose api secrets in logs.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 3,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_859 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 4,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-0-0: polling socket buffer=4096\nDEBUG trace 0-0-1: polling socket buffer=4096\nDEBUG trace 0-0-2: polling socket buffer=4096\nDEBUG trace 0-0-3: polling socket buffer=4096\nDEBUG trace 0-0-4: polling socket buffer=4096\nDEBUG trace 0-0-5: polling socket buffer=4096\nDEBUG trace 0-0-6: polling socket buffer=4096\nDEBUG trace 0-0-7: polling socket buffer=4096\nDEBUG trace 0-0-8: polling socket buffer=4096\nDEBUG trace 0-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 5,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_381 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 6,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-0-0: polling socket buffer=4096\nDEBUG trace 1-0-1: polling socket buffer=4096\nDEBUG trace 1-0-2: polling socket buffer=4096\nDEBUG trace 1-0-3: polling socket buffer=4096\nDEBUG trace 1-0-4: polling socket buffer=4096\nDEBUG trace 1-0-5: polling socket buffer=4096\nDEBUG trace 1-0-6: polling socket buffer=4096\nDEBUG trace 1-0-7: polling socket buffer=4096\nDEBUG trace 1-0-8: polling socket buffer=4096\nDEBUG trace 1-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 7,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_3_350 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 8,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-0-0: polling socket buffer=4096\nDEBUG trace 2-0-1: polling socket buffer=4096\nDEBUG trace 2-0-2: polling socket buffer=4096\nDEBUG trace 2-0-3: polling socket buffer=4096\nDEBUG trace 2-0-4: polling socket buffer=4096\nDEBUG trace 2-0-5: polling socket buffer=4096\nDEBUG trace 2-0-6: polling socket buffer=4096\nDEBUG trace 2-0-7: polling socket buffer=4096\nDEBUG trace 2-0-8: polling socket buffer=4096\nDEBUG trace 2-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 9,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_4_328 sets timeout to 18s and retry limit to 2. Milestone: security step 4 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 10,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-0-0: polling socket buffer=4096\nDEBUG trace 3-0-1: polling socket buffer=4096\nDEBUG trace 3-0-2: polling socket buffer=4096\nDEBUG trace 3-0-3: polling socket buffer=4096\nDEBUG trace 3-0-4: polling socket buffer=4096\nDEBUG trace 3-0-5: polling socket buffer=4096\nDEBUG trace 3-0-6: polling socket buffer=4096\nDEBUG trace 3-0-7: polling socket buffer=4096\nDEBUG trace 3-0-8: polling socket buffer=4096\nDEBUG trace 3-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 11,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_5_242 sets timeout to 19s and retry limit to 3. Milestone: database step 5 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 12,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-0-0: polling socket buffer=4096\nDEBUG trace 4-0-1: polling socket buffer=4096\nDEBUG trace 4-0-2: polling socket buffer=4096\nDEBUG trace 4-0-3: polling socket buffer=4096\nDEBUG trace 4-0-4: polling socket buffer=4096\nDEBUG trace 4-0-5: polling socket buffer=4096\nDEBUG trace 4-0-6: polling socket buffer=4096\nDEBUG trace 4-0-7: polling socket buffer=4096\nDEBUG trace 4-0-8: polling socket buffer=4096\nDEBUG trace 4-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 13,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_6_854 sets timeout to 20s and retry limit to 4. Milestone: api step 6 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 14,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-0-0: polling socket buffer=4096\nDEBUG trace 5-0-1: polling socket buffer=4096\nDEBUG trace 5-0-2: polling socket buffer=4096\nDEBUG trace 5-0-3: polling socket buffer=4096\nDEBUG trace 5-0-4: polling socket buffer=4096\nDEBUG trace 5-0-5: polling socket buffer=4096\nDEBUG trace 5-0-6: polling socket buffer=4096\nDEBUG trace 5-0-7: polling socket buffer=4096\nDEBUG trace 5-0-8: polling socket buffer=4096\nDEBUG trace 5-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 15,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_859 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 16,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_381 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 17,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_1_859 to CORR_1_1_204 for security configuration.",
+      "topic": "security",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 18,
+      "session_id": "small-sess-1",
+      "branch": "alt-branch-1",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-1: BR_1_1_792 enables async security worker.",
+      "topic": "security",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 16,
+      "metadata": {}
+    },
+    {
+      "turn_index": 19,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 20,
+      "session_id": "small-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "q_small-sess-1_inst_0",
+      "session_id": "small-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_1_1_754"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_1_754 retained on main"
+    },
+    {
+      "question_id": "q_small-sess-1_inst_1",
+      "session_id": "small-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_1_2_214"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_2_214 retained on main"
+    },
+    {
+      "question_id": "q_small-sess-1_inst_2",
+      "session_id": "small-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_1_3_125"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_3_125 retained on main"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_0",
+      "session_id": "small-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_1_859"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_1_859 in topic security"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_1",
+      "session_id": "small-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_2_381"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_2_381 in topic database"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_2",
+      "session_id": "small-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_3_350"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_3_350 in topic api"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_3",
+      "session_id": "small-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_4_328"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_4_328 in topic security"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_4",
+      "session_id": "small-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_5_242"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_5_242 in topic database"
+    },
+    {
+      "question_id": "q_small-sess-1_fact_5",
+      "session_id": "small-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_6_854"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_6_854 in topic api"
+    },
+    {
+      "question_id": "q_small-sess-1_corr_0",
+      "session_id": "small-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CORR_1_1_204"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_1_204 replacing FACT_1_1_859"
+    },
+    {
+      "question_id": "q_small-sess-1_br_0",
+      "session_id": "small-sess-1",
+      "category": "branch",
+      "branch": "alt-branch-1",
+      "topic": "security",
+      "expected_phrases": [
+        "BR_1_1_792"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_1_1_792 on alt-branch-1"
+    },
+    {
+      "question_id": "q_small-sess-1_contra_0",
+      "session_id": "small-sess-1",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CONTRA_1_1"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_1_1 detected/retained"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "workloads": {
+    "small": {
+      "name": "small",
+      "seed": 42,
+      "num_sessions": 1,
+      "num_topics": 3,
+      "num_instructions": 3,
+      "num_facts": 6,
+      "num_repeated_facts": 2,
+      "num_contradictions": 1,
+      "num_tool_outputs": 8,
+      "num_branch_points": 1,
+      "num_corrections": 1,
+      "truncation_budget_tokens": 180
+    },
+    "medium": {
+      "name": "medium",
+      "seed": 108,
+      "num_sessions": 2,
+      "num_topics": 4,
+      "num_instructions": 5,
+      "num_facts": 14,
+      "num_repeated_facts": 4,
+      "num_contradictions": 2,
+      "num_tool_outputs": 24,
+      "num_branch_points": 2,
+      "num_corrections": 2,
+      "truncation_budget_tokens": 320
+    },
+    "large": {
+      "name": "large",
+      "seed": 2026,
+      "num_sessions": 2,
+      "num_topics": 5,
+      "num_instructions": 8,
+      "num_facts": 26,
+      "num_repeated_facts": 8,
+      "num_contradictions": 2,
+      "num_tool_outputs": 60,
+      "num_branch_points": 2,
+      "num_corrections": 3,
+      "truncation_budget_tokens": 450
+    }
+  }
+}

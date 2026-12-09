@@ -1,0 +1,13 @@
+strategy_name,dataset_name,original_tokens,active_context_tokens,anchor_tokens,summary_tokens,pruned_tokens,reconstruction_tokens,compression_ratio,token_reduction_pct,counting_method,assembly_latency_ms,total_questions,exact_match_accuracy,fact_retrieval_accuracy,instruction_retention_rate,contradiction_handling_accuracy,missing_context_rate
+Full History,small,1546,1699,0,0,0,1699,0.91,-9.9,estimated,0.99,12,100.0,100.0,100.0,100.0,0.0
+Conventional Summarization,small,1546,262,0,142,1284,262,5.901,83.05,estimated,1.172,12,50.0,62.5,0.0,100.0,50.0
+Truncation,small,1546,177,0,0,1369,177,8.734,88.55,estimated,0.208,12,41.67,50.0,0.0,100.0,58.33
+GitContext-AI,small,1546,417,112,305,1080,417,3.707,73.03,estimated,0.079,12,100.0,100.0,100.0,100.0,0.0
+Full History,medium,7030,7696,0,0,0,7696,0.913,-9.47,estimated,2.224,50,100.0,100.0,100.0,100.0,0.0
+Conventional Summarization,medium,7030,366,0,202,6664,366,19.208,94.79,estimated,3.649,50,36.0,38.89,0.0,100.0,64.0
+Truncation,medium,7030,600,0,0,6430,600,11.717,91.47,estimated,0.354,50,40.0,44.44,0.0,100.0,60.0
+GitContext-AI,medium,7030,1818,396,1422,5040,1818,3.867,74.14,estimated,0.127,50,100.0,100.0,100.0,100.0,0.0
+Full History,large,22302,23858,0,0,0,23858,0.935,-6.98,estimated,5.502,82,100.0,100.0,100.0,100.0,0.0
+Conventional Summarization,large,22302,324,0,160,21978,324,68.833,98.55,estimated,12.578,82,24.39,25.81,0.0,100.0,75.61
+Truncation,large,22302,868,0,0,21434,868,25.694,96.11,estimated,0.489,82,36.59,41.94,0.0,100.0,63.41
+GitContext-AI,large,22302,3204,566,2638,18720,3204,6.961,85.63,estimated,0.271,82,100.0,100.0,100.0,100.0,0.0

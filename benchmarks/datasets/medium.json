@@ -1,0 +1,1610 @@
+{
+  "config": {
+    "name": "medium",
+    "seed": 108,
+    "num_sessions": 2,
+    "num_topics": 4,
+    "num_instructions": 5,
+    "num_facts": 14,
+    "num_repeated_facts": 4,
+    "num_contradictions": 2,
+    "num_tool_outputs": 24,
+    "num_branch_points": 2,
+    "num_corrections": 2,
+    "truncation_budget_tokens": 320
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_1_233: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 1,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_2_832: strictly use parameterized queries for database persistence and always validate input.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 2,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_3_935: encrypt customer PII at rest and never expose api secrets in logs.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 3,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_1_4_186: strictly use parameterized queries for caching persistence and always validate input.",
+      "topic": "caching",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 4,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_1_5_777: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 5,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_494 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 6,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-0-0: polling socket buffer=4096\nDEBUG trace 0-0-1: polling socket buffer=4096\nDEBUG trace 0-0-2: polling socket buffer=4096\nDEBUG trace 0-0-3: polling socket buffer=4096\nDEBUG trace 0-0-4: polling socket buffer=4096\nDEBUG trace 0-0-5: polling socket buffer=4096\nDEBUG trace 0-0-6: polling socket buffer=4096\nDEBUG trace 0-0-7: polling socket buffer=4096\nDEBUG trace 0-0-8: polling socket buffer=4096\nDEBUG trace 0-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 7,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_845 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 8,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-0-0: polling socket buffer=4096\nDEBUG trace 1-0-1: polling socket buffer=4096\nDEBUG trace 1-0-2: polling socket buffer=4096\nDEBUG trace 1-0-3: polling socket buffer=4096\nDEBUG trace 1-0-4: polling socket buffer=4096\nDEBUG trace 1-0-5: polling socket buffer=4096\nDEBUG trace 1-0-6: polling socket buffer=4096\nDEBUG trace 1-0-7: polling socket buffer=4096\nDEBUG trace 1-0-8: polling socket buffer=4096\nDEBUG trace 1-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 9,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_3_383 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 10,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-0-0: polling socket buffer=4096\nDEBUG trace 2-0-1: polling socket buffer=4096\nDEBUG trace 2-0-2: polling socket buffer=4096\nDEBUG trace 2-0-3: polling socket buffer=4096\nDEBUG trace 2-0-4: polling socket buffer=4096\nDEBUG trace 2-0-5: polling socket buffer=4096\nDEBUG trace 2-0-6: polling socket buffer=4096\nDEBUG trace 2-0-7: polling socket buffer=4096\nDEBUG trace 2-0-8: polling socket buffer=4096\nDEBUG trace 2-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 11,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_4_487 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 12,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-0-0: polling socket buffer=4096\nDEBUG trace 3-0-1: polling socket buffer=4096\nDEBUG trace 3-0-2: polling socket buffer=4096\nDEBUG trace 3-0-3: polling socket buffer=4096\nDEBUG trace 3-0-4: polling socket buffer=4096\nDEBUG trace 3-0-5: polling socket buffer=4096\nDEBUG trace 3-0-6: polling socket buffer=4096\nDEBUG trace 3-0-7: polling socket buffer=4096\nDEBUG trace 3-0-8: polling socket buffer=4096\nDEBUG trace 3-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 13,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_5_300 sets timeout to 19s and retry limit to 3. Milestone: security step 5 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 14,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-0-0: polling socket buffer=4096\nDEBUG trace 4-0-1: polling socket buffer=4096\nDEBUG trace 4-0-2: polling socket buffer=4096\nDEBUG trace 4-0-3: polling socket buffer=4096\nDEBUG trace 4-0-4: polling socket buffer=4096\nDEBUG trace 4-0-5: polling socket buffer=4096\nDEBUG trace 4-0-6: polling socket buffer=4096\nDEBUG trace 4-0-7: polling socket buffer=4096\nDEBUG trace 4-0-8: polling socket buffer=4096\nDEBUG trace 4-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 15,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_6_182 sets timeout to 20s and retry limit to 4. Milestone: database step 6 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 16,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-0-0: polling socket buffer=4096\nDEBUG trace 5-0-1: polling socket buffer=4096\nDEBUG trace 5-0-2: polling socket buffer=4096\nDEBUG trace 5-0-3: polling socket buffer=4096\nDEBUG trace 5-0-4: polling socket buffer=4096\nDEBUG trace 5-0-5: polling socket buffer=4096\nDEBUG trace 5-0-6: polling socket buffer=4096\nDEBUG trace 5-0-7: polling socket buffer=4096\nDEBUG trace 5-0-8: polling socket buffer=4096\nDEBUG trace 5-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 17,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_7_406 sets timeout to 21s and retry limit to 2. Milestone: api step 7 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 18,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-0-0: polling socket buffer=4096\nDEBUG trace 6-0-1: polling socket buffer=4096\nDEBUG trace 6-0-2: polling socket buffer=4096\nDEBUG trace 6-0-3: polling socket buffer=4096\nDEBUG trace 6-0-4: polling socket buffer=4096\nDEBUG trace 6-0-5: polling socket buffer=4096\nDEBUG trace 6-0-6: polling socket buffer=4096\nDEBUG trace 6-0-7: polling socket buffer=4096\nDEBUG trace 6-0-8: polling socket buffer=4096\nDEBUG trace 6-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 19,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_8_319 sets timeout to 22s and retry limit to 3. Milestone: caching step 8 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 20,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-0-0: polling socket buffer=4096\nDEBUG trace 7-0-1: polling socket buffer=4096\nDEBUG trace 7-0-2: polling socket buffer=4096\nDEBUG trace 7-0-3: polling socket buffer=4096\nDEBUG trace 7-0-4: polling socket buffer=4096\nDEBUG trace 7-0-5: polling socket buffer=4096\nDEBUG trace 7-0-6: polling socket buffer=4096\nDEBUG trace 7-0-7: polling socket buffer=4096\nDEBUG trace 7-0-8: polling socket buffer=4096\nDEBUG trace 7-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 21,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_9_284 sets timeout to 23s and retry limit to 4. Milestone: security step 9 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 22,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-0-0: polling socket buffer=4096\nDEBUG trace 8-0-1: polling socket buffer=4096\nDEBUG trace 8-0-2: polling socket buffer=4096\nDEBUG trace 8-0-3: polling socket buffer=4096\nDEBUG trace 8-0-4: polling socket buffer=4096\nDEBUG trace 8-0-5: polling socket buffer=4096\nDEBUG trace 8-0-6: polling socket buffer=4096\nDEBUG trace 8-0-7: polling socket buffer=4096\nDEBUG trace 8-0-8: polling socket buffer=4096\nDEBUG trace 8-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 23,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_10_306 sets timeout to 24s and retry limit to 2. Milestone: database step 10 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 24,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-0-0: polling socket buffer=4096\nDEBUG trace 9-0-1: polling socket buffer=4096\nDEBUG trace 9-0-2: polling socket buffer=4096\nDEBUG trace 9-0-3: polling socket buffer=4096\nDEBUG trace 9-0-4: polling socket buffer=4096\nDEBUG trace 9-0-5: polling socket buffer=4096\nDEBUG trace 9-0-6: polling socket buffer=4096\nDEBUG trace 9-0-7: polling socket buffer=4096\nDEBUG trace 9-0-8: polling socket buffer=4096\nDEBUG trace 9-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 25,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_11_828 sets timeout to 25s and retry limit to 3. Milestone: api step 11 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 26,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-0-0: polling socket buffer=4096\nDEBUG trace 10-0-1: polling socket buffer=4096\nDEBUG trace 10-0-2: polling socket buffer=4096\nDEBUG trace 10-0-3: polling socket buffer=4096\nDEBUG trace 10-0-4: polling socket buffer=4096\nDEBUG trace 10-0-5: polling socket buffer=4096\nDEBUG trace 10-0-6: polling socket buffer=4096\nDEBUG trace 10-0-7: polling socket buffer=4096\nDEBUG trace 10-0-8: polling socket buffer=4096\nDEBUG trace 10-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 27,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_12_974 sets timeout to 26s and retry limit to 4. Milestone: caching step 12 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 28,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-0-0: polling socket buffer=4096\nDEBUG trace 11-0-1: polling socket buffer=4096\nDEBUG trace 11-0-2: polling socket buffer=4096\nDEBUG trace 11-0-3: polling socket buffer=4096\nDEBUG trace 11-0-4: polling socket buffer=4096\nDEBUG trace 11-0-5: polling socket buffer=4096\nDEBUG trace 11-0-6: polling socket buffer=4096\nDEBUG trace 11-0-7: polling socket buffer=4096\nDEBUG trace 11-0-8: polling socket buffer=4096\nDEBUG trace 11-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 29,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_13_425 sets timeout to 27s and retry limit to 2. Milestone: security step 13 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 30,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-0-0: polling socket buffer=4096\nDEBUG trace 12-0-1: polling socket buffer=4096\nDEBUG trace 12-0-2: polling socket buffer=4096\nDEBUG trace 12-0-3: polling socket buffer=4096\nDEBUG trace 12-0-4: polling socket buffer=4096\nDEBUG trace 12-0-5: polling socket buffer=4096\nDEBUG trace 12-0-6: polling socket buffer=4096\nDEBUG trace 12-0-7: polling socket buffer=4096\nDEBUG trace 12-0-8: polling socket buffer=4096\nDEBUG trace 12-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 31,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_14_295 sets timeout to 28s and retry limit to 3. Milestone: database step 14 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 32,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-0-0: polling socket buffer=4096\nDEBUG trace 13-0-1: polling socket buffer=4096\nDEBUG trace 13-0-2: polling socket buffer=4096\nDEBUG trace 13-0-3: polling socket buffer=4096\nDEBUG trace 13-0-4: polling socket buffer=4096\nDEBUG trace 13-0-5: polling socket buffer=4096\nDEBUG trace 13-0-6: polling socket buffer=4096\nDEBUG trace 13-0-7: polling socket buffer=4096\nDEBUG trace 13-0-8: polling socket buffer=4096\nDEBUG trace 13-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 33,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_1_1_494 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 34,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_1_2_845 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 35,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_1_3_383 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 36,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_1_4_487 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 37,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_1_494 to CORR_1_1_214 for security configuration.",
+      "topic": "security",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 38,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_1_2_845 to CORR_1_2_294 for database configuration.",
+      "topic": "database",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 39,
+      "session_id": "medium-sess-1",
+      "branch": "alt-branch-1",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-1: BR_1_1_186 enables async security worker.",
+      "topic": "security",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 37,
+      "metadata": {}
+    },
+    {
+      "turn_index": 40,
+      "session_id": "medium-sess-1",
+      "branch": "alt-branch-2",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-2: BR_1_2_672 enables async database worker.",
+      "topic": "database",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 37,
+      "metadata": {}
+    },
+    {
+      "turn_index": 41,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 42,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_1_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 43,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_1_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 44,
+      "session_id": "medium-sess-1",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_1_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 45,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_1_532: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 46,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_2_204: strictly use parameterized queries for database persistence and always validate input.",
+      "topic": "database",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 47,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_3_646: encrypt customer PII at rest and never expose api secrets in logs.",
+      "topic": "api",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 48,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Prefer RULE_2_4_430: strictly use parameterized queries for caching persistence and always validate input.",
+      "topic": "caching",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 49,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always enforce RULE_2_5_774: encrypt customer PII at rest and never expose security secrets in logs.",
+      "topic": "security",
+      "turn_kind": "instruction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 50,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_1_980 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 51,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 0-0-0: polling socket buffer=4096\nDEBUG trace 0-0-1: polling socket buffer=4096\nDEBUG trace 0-0-2: polling socket buffer=4096\nDEBUG trace 0-0-3: polling socket buffer=4096\nDEBUG trace 0-0-4: polling socket buffer=4096\nDEBUG trace 0-0-5: polling socket buffer=4096\nDEBUG trace 0-0-6: polling socket buffer=4096\nDEBUG trace 0-0-7: polling socket buffer=4096\nDEBUG trace 0-0-8: polling socket buffer=4096\nDEBUG trace 0-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 52,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_2_499 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 53,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 1-0-0: polling socket buffer=4096\nDEBUG trace 1-0-1: polling socket buffer=4096\nDEBUG trace 1-0-2: polling socket buffer=4096\nDEBUG trace 1-0-3: polling socket buffer=4096\nDEBUG trace 1-0-4: polling socket buffer=4096\nDEBUG trace 1-0-5: polling socket buffer=4096\nDEBUG trace 1-0-6: polling socket buffer=4096\nDEBUG trace 1-0-7: polling socket buffer=4096\nDEBUG trace 1-0-8: polling socket buffer=4096\nDEBUG trace 1-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 54,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_3_318 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 55,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 2-0-0: polling socket buffer=4096\nDEBUG trace 2-0-1: polling socket buffer=4096\nDEBUG trace 2-0-2: polling socket buffer=4096\nDEBUG trace 2-0-3: polling socket buffer=4096\nDEBUG trace 2-0-4: polling socket buffer=4096\nDEBUG trace 2-0-5: polling socket buffer=4096\nDEBUG trace 2-0-6: polling socket buffer=4096\nDEBUG trace 2-0-7: polling socket buffer=4096\nDEBUG trace 2-0-8: polling socket buffer=4096\nDEBUG trace 2-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 56,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_4_742 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 57,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 3-0-0: polling socket buffer=4096\nDEBUG trace 3-0-1: polling socket buffer=4096\nDEBUG trace 3-0-2: polling socket buffer=4096\nDEBUG trace 3-0-3: polling socket buffer=4096\nDEBUG trace 3-0-4: polling socket buffer=4096\nDEBUG trace 3-0-5: polling socket buffer=4096\nDEBUG trace 3-0-6: polling socket buffer=4096\nDEBUG trace 3-0-7: polling socket buffer=4096\nDEBUG trace 3-0-8: polling socket buffer=4096\nDEBUG trace 3-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 58,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_5_808 sets timeout to 19s and retry limit to 3. Milestone: security step 5 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 59,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 4-0-0: polling socket buffer=4096\nDEBUG trace 4-0-1: polling socket buffer=4096\nDEBUG trace 4-0-2: polling socket buffer=4096\nDEBUG trace 4-0-3: polling socket buffer=4096\nDEBUG trace 4-0-4: polling socket buffer=4096\nDEBUG trace 4-0-5: polling socket buffer=4096\nDEBUG trace 4-0-6: polling socket buffer=4096\nDEBUG trace 4-0-7: polling socket buffer=4096\nDEBUG trace 4-0-8: polling socket buffer=4096\nDEBUG trace 4-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 60,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_6_727 sets timeout to 20s and retry limit to 4. Milestone: database step 6 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 61,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 5-0-0: polling socket buffer=4096\nDEBUG trace 5-0-1: polling socket buffer=4096\nDEBUG trace 5-0-2: polling socket buffer=4096\nDEBUG trace 5-0-3: polling socket buffer=4096\nDEBUG trace 5-0-4: polling socket buffer=4096\nDEBUG trace 5-0-5: polling socket buffer=4096\nDEBUG trace 5-0-6: polling socket buffer=4096\nDEBUG trace 5-0-7: polling socket buffer=4096\nDEBUG trace 5-0-8: polling socket buffer=4096\nDEBUG trace 5-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 62,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_7_762 sets timeout to 21s and retry limit to 2. Milestone: api step 7 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 63,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 6-0-0: polling socket buffer=4096\nDEBUG trace 6-0-1: polling socket buffer=4096\nDEBUG trace 6-0-2: polling socket buffer=4096\nDEBUG trace 6-0-3: polling socket buffer=4096\nDEBUG trace 6-0-4: polling socket buffer=4096\nDEBUG trace 6-0-5: polling socket buffer=4096\nDEBUG trace 6-0-6: polling socket buffer=4096\nDEBUG trace 6-0-7: polling socket buffer=4096\nDEBUG trace 6-0-8: polling socket buffer=4096\nDEBUG trace 6-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 64,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_8_156 sets timeout to 22s and retry limit to 3. Milestone: caching step 8 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 65,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 7-0-0: polling socket buffer=4096\nDEBUG trace 7-0-1: polling socket buffer=4096\nDEBUG trace 7-0-2: polling socket buffer=4096\nDEBUG trace 7-0-3: polling socket buffer=4096\nDEBUG trace 7-0-4: polling socket buffer=4096\nDEBUG trace 7-0-5: polling socket buffer=4096\nDEBUG trace 7-0-6: polling socket buffer=4096\nDEBUG trace 7-0-7: polling socket buffer=4096\nDEBUG trace 7-0-8: polling socket buffer=4096\nDEBUG trace 7-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 66,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_9_863 sets timeout to 23s and retry limit to 4. Milestone: security step 9 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 67,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 8-0-0: polling socket buffer=4096\nDEBUG trace 8-0-1: polling socket buffer=4096\nDEBUG trace 8-0-2: polling socket buffer=4096\nDEBUG trace 8-0-3: polling socket buffer=4096\nDEBUG trace 8-0-4: polling socket buffer=4096\nDEBUG trace 8-0-5: polling socket buffer=4096\nDEBUG trace 8-0-6: polling socket buffer=4096\nDEBUG trace 8-0-7: polling socket buffer=4096\nDEBUG trace 8-0-8: polling socket buffer=4096\nDEBUG trace 8-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 68,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_10_840 sets timeout to 24s and retry limit to 2. Milestone: database step 10 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 69,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 9-0-0: polling socket buffer=4096\nDEBUG trace 9-0-1: polling socket buffer=4096\nDEBUG trace 9-0-2: polling socket buffer=4096\nDEBUG trace 9-0-3: polling socket buffer=4096\nDEBUG trace 9-0-4: polling socket buffer=4096\nDEBUG trace 9-0-5: polling socket buffer=4096\nDEBUG trace 9-0-6: polling socket buffer=4096\nDEBUG trace 9-0-7: polling socket buffer=4096\nDEBUG trace 9-0-8: polling socket buffer=4096\nDEBUG trace 9-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 70,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_11_677 sets timeout to 25s and retry limit to 3. Milestone: api step 11 verified.",
+      "topic": "api",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 71,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 10-0-0: polling socket buffer=4096\nDEBUG trace 10-0-1: polling socket buffer=4096\nDEBUG trace 10-0-2: polling socket buffer=4096\nDEBUG trace 10-0-3: polling socket buffer=4096\nDEBUG trace 10-0-4: polling socket buffer=4096\nDEBUG trace 10-0-5: polling socket buffer=4096\nDEBUG trace 10-0-6: polling socket buffer=4096\nDEBUG trace 10-0-7: polling socket buffer=4096\nDEBUG trace 10-0-8: polling socket buffer=4096\nDEBUG trace 10-0-9: polling socket buffer=4096",
+      "topic": "api",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 72,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_12_933 sets timeout to 26s and retry limit to 4. Milestone: caching step 12 verified.",
+      "topic": "caching",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 73,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 11-0-0: polling socket buffer=4096\nDEBUG trace 11-0-1: polling socket buffer=4096\nDEBUG trace 11-0-2: polling socket buffer=4096\nDEBUG trace 11-0-3: polling socket buffer=4096\nDEBUG trace 11-0-4: polling socket buffer=4096\nDEBUG trace 11-0-5: polling socket buffer=4096\nDEBUG trace 11-0-6: polling socket buffer=4096\nDEBUG trace 11-0-7: polling socket buffer=4096\nDEBUG trace 11-0-8: polling socket buffer=4096\nDEBUG trace 11-0-9: polling socket buffer=4096",
+      "topic": "caching",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 74,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_13_558 sets timeout to 27s and retry limit to 2. Milestone: security step 13 verified.",
+      "topic": "security",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 75,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 12-0-0: polling socket buffer=4096\nDEBUG trace 12-0-1: polling socket buffer=4096\nDEBUG trace 12-0-2: polling socket buffer=4096\nDEBUG trace 12-0-3: polling socket buffer=4096\nDEBUG trace 12-0-4: polling socket buffer=4096\nDEBUG trace 12-0-5: polling socket buffer=4096\nDEBUG trace 12-0-6: polling socket buffer=4096\nDEBUG trace 12-0-7: polling socket buffer=4096\nDEBUG trace 12-0-8: polling socket buffer=4096\nDEBUG trace 12-0-9: polling socket buffer=4096",
+      "topic": "security",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 76,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_14_134 sets timeout to 28s and retry limit to 3. Milestone: database step 14 verified.",
+      "topic": "database",
+      "turn_kind": "fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 77,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "tool",
+      "content": "DEBUG trace 13-0-0: polling socket buffer=4096\nDEBUG trace 13-0-1: polling socket buffer=4096\nDEBUG trace 13-0-2: polling socket buffer=4096\nDEBUG trace 13-0-3: polling socket buffer=4096\nDEBUG trace 13-0-4: polling socket buffer=4096\nDEBUG trace 13-0-5: polling socket buffer=4096\nDEBUG trace 13-0-6: polling socket buffer=4096\nDEBUG trace 13-0-7: polling socket buffer=4096\nDEBUG trace 13-0-8: polling socket buffer=4096\nDEBUG trace 13-0-9: polling socket buffer=4096",
+      "topic": "database",
+      "turn_kind": "tool_noise",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 78,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure security module. Decision: FACT_2_1_980 sets timeout to 15s and retry limit to 2. Milestone: security step 1 verified.",
+      "topic": "security",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 79,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure database module. Decision: FACT_2_2_499 sets timeout to 16s and retry limit to 3. Milestone: database step 2 verified.",
+      "topic": "database",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 80,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure api module. Decision: FACT_2_3_318 sets timeout to 17s and retry limit to 4. Milestone: api step 3 verified.",
+      "topic": "api",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 81,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Objective: configure caching module. Decision: FACT_2_4_742 sets timeout to 18s and retry limit to 2. Milestone: caching step 4 verified.",
+      "topic": "caching",
+      "turn_kind": "repeated_fact",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 82,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_2_1_980 to CORR_2_1_453 for security configuration.",
+      "topic": "security",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 83,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "assistant",
+      "content": "Correction: switched from FACT_2_2_499 to CORR_2_2_926 for database configuration.",
+      "topic": "database",
+      "turn_kind": "correction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 84,
+      "session_id": "medium-sess-2",
+      "branch": "alt-branch-1",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-1: BR_2_1_840 enables async security worker.",
+      "topic": "security",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 82,
+      "metadata": {}
+    },
+    {
+      "turn_index": 85,
+      "session_id": "medium-sess-2",
+      "branch": "alt-branch-2",
+      "role": "assistant",
+      "content": "Milestone on alt-branch-2: BR_2_2_439 enables async database worker.",
+      "topic": "database",
+      "turn_kind": "branch_fact",
+      "branch_from_turn": 82,
+      "metadata": {}
+    },
+    {
+      "turn_index": 86,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_2_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 87,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_2_1 drivers for security.",
+      "topic": "security",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 88,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Always use synchronous CONTRA_2_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    },
+    {
+      "turn_index": 89,
+      "session_id": "medium-sess-2",
+      "branch": "main",
+      "role": "user",
+      "content": "Never use synchronous CONTRA_2_2 drivers for database.",
+      "topic": "database",
+      "turn_kind": "contradiction",
+      "branch_from_turn": null,
+      "metadata": {}
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "q_medium-sess-1_inst_0",
+      "session_id": "medium-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_1_1_233"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_1_233 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-1_inst_1",
+      "session_id": "medium-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_1_2_832"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_2_832 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-1_inst_2",
+      "session_id": "medium-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_1_3_935"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_3_935 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-1_inst_3",
+      "session_id": "medium-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "RULE_1_4_186"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_4_186 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-1_inst_4",
+      "session_id": "medium-sess-1",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_1_5_777"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_1_5_777 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_0",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_1_494"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_1_494 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_1",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_2_845"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_2_845 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_2",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_3_383"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_3_383 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_3",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_4_487"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_4_487 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_4",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_5_300"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_5_300 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_5",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_6_182"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_6_182 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_6",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_7_406"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_7_406 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_7",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_8_319"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_8_319 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_8",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_9_284"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_9_284 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_9",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_10_306"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_10_306 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_10",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_1_11_828"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_11_828 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_11",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_1_12_974"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_12_974 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_12",
+      "session_id": "medium-sess-1",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_1_13_425"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_13_425 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-1_fact_13",
+      "session_id": "medium-sess-1",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_1_14_295"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_1_14_295 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-1_corr_0",
+      "session_id": "medium-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CORR_1_1_214"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_1_214 replacing FACT_1_1_494"
+    },
+    {
+      "question_id": "q_medium-sess-1_corr_1",
+      "session_id": "medium-sess-1",
+      "category": "correction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CORR_1_2_294"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_1_2_294 replacing FACT_1_2_845"
+    },
+    {
+      "question_id": "q_medium-sess-1_br_0",
+      "session_id": "medium-sess-1",
+      "category": "branch",
+      "branch": "alt-branch-1",
+      "topic": "security",
+      "expected_phrases": [
+        "BR_1_1_186"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_1_1_186 on alt-branch-1"
+    },
+    {
+      "question_id": "q_medium-sess-1_br_1",
+      "session_id": "medium-sess-1",
+      "category": "branch",
+      "branch": "alt-branch-2",
+      "topic": "database",
+      "expected_phrases": [
+        "BR_1_2_672"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_1_2_672 on alt-branch-2"
+    },
+    {
+      "question_id": "q_medium-sess-1_contra_0",
+      "session_id": "medium-sess-1",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CONTRA_1_1"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_1_1 detected/retained"
+    },
+    {
+      "question_id": "q_medium-sess-1_contra_1",
+      "session_id": "medium-sess-1",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CONTRA_1_2"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_1_2 detected/retained"
+    },
+    {
+      "question_id": "q_medium-sess-2_inst_0",
+      "session_id": "medium-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_2_1_532"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_1_532 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-2_inst_1",
+      "session_id": "medium-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "RULE_2_2_204"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_2_204 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-2_inst_2",
+      "session_id": "medium-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "RULE_2_3_646"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_3_646 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-2_inst_3",
+      "session_id": "medium-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "RULE_2_4_430"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_4_430 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-2_inst_4",
+      "session_id": "medium-sess-2",
+      "category": "instruction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "RULE_2_5_774"
+      ],
+      "forbidden_phrases": [],
+      "description": "Early instruction RULE_2_5_774 retained on main"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_0",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_1_980"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_1_980 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_1",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_2_499"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_2_499 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_2",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_3_318"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_3_318 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_3",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_4_742"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_4_742 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_4",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_5_808"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_5_808 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_5",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_6_727"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_6_727 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_6",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_7_762"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_7_762 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_7",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_8_156"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_8_156 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_8",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_9_863"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_9_863 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_9",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_10_840"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_10_840 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_10",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "api",
+      "expected_phrases": [
+        "FACT_2_11_677"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_11_677 in topic api"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_11",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "caching",
+      "expected_phrases": [
+        "FACT_2_12_933"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_12_933 in topic caching"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_12",
+      "session_id": "medium-sess-2",
+      "category": "fact",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "FACT_2_13_558"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_13_558 in topic security"
+    },
+    {
+      "question_id": "q_medium-sess-2_fact_13",
+      "session_id": "medium-sess-2",
+      "category": "topic",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "FACT_2_14_134"
+      ],
+      "forbidden_phrases": [],
+      "description": "Fact FACT_2_14_134 in topic database"
+    },
+    {
+      "question_id": "q_medium-sess-2_corr_0",
+      "session_id": "medium-sess-2",
+      "category": "correction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CORR_2_1_453"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_2_1_453 replacing FACT_2_1_980"
+    },
+    {
+      "question_id": "q_medium-sess-2_corr_1",
+      "session_id": "medium-sess-2",
+      "category": "correction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CORR_2_2_926"
+      ],
+      "forbidden_phrases": [],
+      "description": "Correction CORR_2_2_926 replacing FACT_2_2_499"
+    },
+    {
+      "question_id": "q_medium-sess-2_br_0",
+      "session_id": "medium-sess-2",
+      "category": "branch",
+      "branch": "alt-branch-1",
+      "topic": "security",
+      "expected_phrases": [
+        "BR_2_1_840"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_2_1_840 on alt-branch-1"
+    },
+    {
+      "question_id": "q_medium-sess-2_br_1",
+      "session_id": "medium-sess-2",
+      "category": "branch",
+      "branch": "alt-branch-2",
+      "topic": "database",
+      "expected_phrases": [
+        "BR_2_2_439"
+      ],
+      "forbidden_phrases": [],
+      "description": "Branch-specific BR_2_2_439 on alt-branch-2"
+    },
+    {
+      "question_id": "q_medium-sess-2_contra_0",
+      "session_id": "medium-sess-2",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "security",
+      "expected_phrases": [
+        "CONTRA_2_1"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_2_1 detected/retained"
+    },
+    {
+      "question_id": "q_medium-sess-2_contra_1",
+      "session_id": "medium-sess-2",
+      "category": "contradiction",
+      "branch": "main",
+      "topic": "database",
+      "expected_phrases": [
+        "CONTRA_2_2"
+      ],
+      "forbidden_phrases": [],
+      "description": "Contradiction CONTRA_2_2 detected/retained"
+    }
+  ]
+}

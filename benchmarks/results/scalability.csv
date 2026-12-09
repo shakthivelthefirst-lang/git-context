@@ -1,0 +1,5 @@
+commits,db_size_mb,peak_memory_mb,commit_total_s,commit_ms_per_commit,assembly_med_ms,assembly_max_ms,history_med_ms,history_max_ms,dag_val_med_ms,dag_val_max_ms,switch_med_ms,switch_max_ms,diff_med_ms,diff_max_ms,merge_preview_med_ms,merge_preview_max_ms,rollback_med_ms,rollback_max_ms,reconstruct_med_ms,reconstruct_max_ms
+100,0.297,0.76,0.73,7.3,0.74,0.74,1.07,1.41,156.68,158.35,1.38,1.47,1.76,4.56,3.27,4.45,0.98,1.24,0.48,0.65
+500,1.266,8.68,7.418,14.84,2.39,2.63,8.18,10.57,2430.4,2584.08,0.14,0.31,2.54,4.15,2.65,2.9,0.23,0.35,0.95,1.12
+1000,2.691,29.51,13.039,13.04,6.67,6.94,14.75,15.38,10781.4,15453.83,0.85,1.14,23.78,23.85,24.54,25.17,1.56,2.45,5.51,5.87
+2000,6.316,107.89,29.681,14.84,2.66,4.41,6.63,8.37,15913.25,16044.83,0.24,0.48,15.26,49.19,18.45,18.55,0.33,0.74,3.76,4.41

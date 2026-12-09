@@ -1,0 +1,5 @@
+scenario_id,description,drift_before_recovery,drift_after_recovery,permanent_drift_eliminated,details
+anchor_under_repeated_noise,Anchor preservation after 25 raw tool noise turns,False,False,True,Verbatim Anchor retained word-for-word.
+rollback_from_drifted_plan,Rollback to pre-drift commit recovers clean milestone,True,False,True,Rollback restored pre-drift state while preserving newer commit in history.
+branch_isolation_recovery,Branch-specific context isolation and recovery,False,False,True,Main and alt-cache branches reconstructed independently without cross-leakage.
+merge_conflict_visibility,Conflicting instructions blocked and surfaced before merge,True,False,True,Opposing ORM instructions surfaced as explicit conflict; neither anchor overwritten.
